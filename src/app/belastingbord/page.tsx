@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHeader from "@/components/PageHeader";
 import { Section, SectionHeading } from "@/components/Section";
 import AnswerBox from "@/components/AnswerBox";
@@ -93,6 +94,22 @@ export default function Page() {
           </AnswerBox>
 
           <BelastingbordFiguur />
+
+          <figure className="mx-auto mt-8 max-w-xs">
+            <div className="overflow-hidden rounded-lg border border-navy-200 bg-white p-3">
+              <Image
+                src="/images/belastingbord-voorbeeld-leverancier.jpg"
+                alt="Voorbeeld van een fysiek belastingbord voor een palletstelling met waarschuwingspictogrammen, een QR-code en een tabel met de maximale belastingen"
+                width={250}
+                height={177}
+                className="mx-auto h-auto w-full"
+              />
+            </div>
+            <figcaption className="mt-2 text-center text-sm text-navy-500">
+              Zo ziet een fysiek belastingbord op een palletstelling eruit. Op uw eigen
+              bord staan de waarden die bij uw situatie horen ingevuld.
+            </figcaption>
+          </figure>
 
           <h2 className="display mt-10 text-2xl text-navy-950 sm:text-3xl">De onderdelen uitgelegd</h2>
           <ol className="mt-6 space-y-4">
