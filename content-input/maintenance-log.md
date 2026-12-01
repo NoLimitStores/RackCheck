@@ -31,3 +31,10 @@
 - Nieuwe secties: vergelijkingstabel nulkeuring vs periodieke keuring, wanneer aan de orde (incl. ombouw, lid 4), wat wordt beoordeeld, bewaren en vervolg. FAQ van 2 naar 5 vragen.
 - Hoofdafbeelding toegevoegd (palletstelling-belastingborden-overkapping.jpg). Title/h1/meta aangescherpt op nulinspectie + nulkeuring; slug behouden; updated 2026-10-15.
 - Related aangevuld met verschil-stellinginspectie-stellingkeuring; inkomende links toegevoegd vanuit verschil-stellinginspectie-stellingkeuring en interne-controle-vs-externe-inspectie.
+
+## 2026-12-01: wie-mag-stellingen-inspecteren
+- Reden: dun kernartikel zonder eigen foto en met maar 1 inkomende kennisbanklink. De FAQ over de eigen technische dienst was onvolledig: Arboportaal en de toelichting bij artikel 7.4a (Staatsblad 1998, 589) noemen de technische dienst van het eigen bedrijf uitdrukkelijk als mogelijke keurder.
+- Nieuwe secties: wettelijk kader, invulling van deskundig (kennis, kunde, keuringsuitrusting; plicht van de werkgever zich te overtuigen), tabel wie welke controle doet, eigen technische dienst, onafhankelijkheid (incl. Arbocatalogus Handel groeit als sectorafspraak), certificaten, keuze van een inspecteur, vastleggen, bronnen. FAQ van 2 naar 5 vragen.
+- Bronnen geraadpleegd 2026-12-01: Arboportaal, Staatsblad 1998 589 en Arbocatalogus Handel groeit. Let op: wetten.overheid.nl gaf een botcontrole en is deze run niet rechtstreeks geraadpleegd; lidnummers daarom niet in de tekst genoemd.
+- Hoofdafbeelding toegevoegd (waterpas-staander-detail.jpg, nieuw, nog niet in de kennisbank gebruikt). Meta title/description aangescherpt; slug behouden; updated 2026-12-01.
+- Related uitgebreid met interne-controle-vs-externe-inspectie en documenten-magazijnstellingen; inkomende links toegevoegd vanuit interne-controle-vs-externe-inspectie, hoe-vaak-stellingen-keuren, wat-is-een-prses en arbeidsinspectie-magazijn.
