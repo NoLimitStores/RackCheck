@@ -26,7 +26,7 @@ wat-is-een-prses, schadeclassificatie, na-heftruckaanrijding, wat-wordt-gecontro
 belastingbord, kosten-stellinginspectie, aanrijdschade-voorkomen, staander-rechtbuigen-lassen,
 nulinspectie, interne-controle-vs-externe-inspectie, checklist-veilige-magazijnstelling,
 magazijn-voorbereiden-op-inspectie, informatie-in-inspectierapport, hoe-lang-duurt-stellinginspectie,
-liggerborging-ontbreekt.
+liggerborging-ontbreekt, klimmen-in-stelling.
 
 Bestaande pagina's buiten deze routine: `/inspecties/palletstelling`, `/inspecties/legbordstelling`,
 `/inspecties/draagarmstelling`, `/regio/[plaats]`, `/stellinginspectie`, `/prijzen`,
@@ -314,7 +314,8 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Gewenste CTA: inspectie aanvragen
   - Opmerking: vergelijkbaar format als losse-vloerankers-magazijnstelling. Raakvlak: wat-wordt-gecontroleerd en checklist noemen borging alleen als controlepunt; hier focus op functie, oorzaken (aanrijding van onderaf, herinrichting) en wat te doen. Bron: fabrikantinstructie, NEN-EN 15635 (alleen benoemen, niet citeren), Arbobesluit 7.4a. Geen classificatie verzinnen.
 
-- [ ] Klimmen in een magazijnstelling: mag dat?
+- [x] Klimmen in een magazijnstelling: mag dat?
+  - Gepubliceerd: 2026-12-03 -> https://www.rackcheck.nl/kennisbank//
   - Primair zoekwoord: klimmen in stelling
   - Secundaire zoekwoorden: stelling beklimmen verboden, op liggers staan magazijn, werken op hoogte stelling
   - Zoekintentie: informatief (veiligheid/gedrag)

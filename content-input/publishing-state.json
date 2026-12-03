@@ -1,10 +1,10 @@
 {
   "publicationFrequency": "daily",
-  "lastSuccessfulRun": "2026-12-01",
-  "lastActionType": "maintenance",
-  "newArticlesSinceMaintenance": 0,
-  "totalNewArticles": 21,
+  "lastSuccessfulRun": "2026-12-03",
+  "lastActionType": "new",
+  "newArticlesSinceMaintenance": 1,
+  "totalNewArticles": 22,
   "totalMaintenanceUpdates": 5,
-  "lastPublishedUrl": "https://www.rackcheck.nl/kennisbank/liggerborging-ontbreekt/",
+  "lastPublishedUrl": "https://www.rackcheck.nl/kennisbank/klimmen-in-stelling/",
   "lastMaintenanceUrl": "https://www.rackcheck.nl/kennisbank/wie-mag-stellingen-inspecteren/"
 }
