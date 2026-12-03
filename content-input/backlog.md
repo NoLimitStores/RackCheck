@@ -315,7 +315,7 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Opmerking: vergelijkbaar format als losse-vloerankers-magazijnstelling. Raakvlak: wat-wordt-gecontroleerd en checklist noemen borging alleen als controlepunt; hier focus op functie, oorzaken (aanrijding van onderaf, herinrichting) en wat te doen. Bron: fabrikantinstructie, NEN-EN 15635 (alleen benoemen, niet citeren), Arbobesluit 7.4a. Geen classificatie verzinnen.
 
 - [x] Klimmen in een magazijnstelling: mag dat?
-  - Gepubliceerd: 2026-12-03 -> https://www.rackcheck.nl/kennisbank//
+  - Gepubliceerd: 2026-12-03 -> https://www.rackcheck.nl/kennisbank/klimmen-in-stelling/
   - Primair zoekwoord: klimmen in stelling
   - Secundaire zoekwoorden: stelling beklimmen verboden, op liggers staan magazijn, werken op hoogte stelling
   - Zoekintentie: informatief (veiligheid/gedrag)
