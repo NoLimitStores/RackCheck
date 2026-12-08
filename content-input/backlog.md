@@ -26,7 +26,7 @@ wat-is-een-prses, schadeclassificatie, na-heftruckaanrijding, wat-wordt-gecontro
 belastingbord, kosten-stellinginspectie, aanrijdschade-voorkomen, staander-rechtbuigen-lassen,
 nulinspectie, interne-controle-vs-externe-inspectie, checklist-veilige-magazijnstelling,
 magazijn-voorbereiden-op-inspectie, informatie-in-inspectierapport, hoe-lang-duurt-stellinginspectie,
-liggerborging-ontbreekt, klimmen-in-stelling.
+liggerborging-ontbreekt, klimmen-in-stelling, doorvalbeveiliging-palletstelling.
 
 Bestaande pagina's buiten deze routine: `/inspecties/palletstelling`, `/inspecties/legbordstelling`,
 `/inspecties/draagarmstelling`, `/regio/[plaats]`, `/stellinginspectie`, `/prijzen`,
