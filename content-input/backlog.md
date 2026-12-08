@@ -322,7 +322,8 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Gewenste CTA: vrijblijvend advies aanvragen
   - Opmerking: geen bestaand artikel. Bronnen: Arbobesluit hoofdstuk 3 (valgevaar, art. 3.16) en hoofdstuk 7 (gebruik arbeidsmiddelen volgens bestemming), Arboportaal "Werken op hoogte". Alternatieven benoemen (orderpicker, rolsteiger, trap) zonder merkadvies.
 
-- [ ] Doorvalbeveiliging in palletstellingen: wanneer is die nodig?
+- [x] Doorvalbeveiliging in palletstellingen: wanneer is die nodig?
+  - Gepubliceerd: 2026-12-08 -> https://www.rackcheck.nl/kennisbank/doorvalbeveiliging-palletstelling/
   - Primair zoekwoord: doorvalbeveiliging palletstelling
   - Secundaire zoekwoorden: doorvalnet stelling, rugleuning palletstelling, vallende lading magazijn
   - Zoekintentie: informatief / oplossingsgericht
