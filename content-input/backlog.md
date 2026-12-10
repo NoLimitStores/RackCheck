@@ -26,7 +26,7 @@ wat-is-een-prses, schadeclassificatie, na-heftruckaanrijding, wat-wordt-gecontro
 belastingbord, kosten-stellinginspectie, aanrijdschade-voorkomen, staander-rechtbuigen-lassen,
 nulinspectie, interne-controle-vs-externe-inspectie, checklist-veilige-magazijnstelling,
 magazijn-voorbereiden-op-inspectie, informatie-in-inspectierapport, hoe-lang-duurt-stellinginspectie,
-liggerborging-ontbreekt, klimmen-in-stelling, doorvalbeveiliging-palletstelling.
+liggerborging-ontbreekt, klimmen-in-stelling, doorvalbeveiliging-palletstelling, pallets-plaatsen-in-stelling.
 
 Bestaande pagina's buiten deze routine: `/inspecties/palletstelling`, `/inspecties/legbordstelling`,
 `/inspecties/draagarmstelling`, `/regio/[plaats]`, `/stellinginspectie`, `/prijzen`,
@@ -330,7 +330,8 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Gewenste CTA: vrijblijvend advies aanvragen
   - Opmerking: geen bestaande treffers op "doorval" in src. Bronnen: Arbobesluit (vallende voorwerpen, art. 3.16 en hoofdstuk 7), RI&E, fabrikantinstructie. Niet stellen dat het altijd verplicht is; het hangt af van de risicobeoordeling. Benoemen wat de inspecteur hierbij beoordeelt.
 
-- [ ] Pallets in een stelling plaatsen: welke fouten ziet u het vaakst?
+- [x] Pallets in een stelling plaatsen: welke fouten ziet u het vaakst?
+  - Gepubliceerd: 2026-12-10 -> https://www.rackcheck.nl/kennisbank/pallets-plaatsen-in-stelling/
   - Primair zoekwoord: pallets correct plaatsen stelling
   - Secundaire zoekwoorden: palletoverstek ligger, beschadigde pallet stelling, pallet dwars op ligger
   - Zoekintentie: informatief (dagelijks gebruik)
