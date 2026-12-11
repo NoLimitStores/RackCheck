@@ -3,8 +3,23 @@
 Doel: organische autoriteit rond magazijnstellingen en stellinginspecties, doorgestuurd naar een inspectieaanvraag.
 
 Deze backlog is uitsluitend voor **informatieve kennisbankartikelen** onder `/kennisbank/[slug]`
-(datamodel: objecten in `src/lib/kennisbank.ts`). De dagelijkse contentroutine kiest het
-eerste openstaande geschikte item in prioriteitsvolgorde.
+(datamodel: objecten in `src/lib/kennisbank.ts`).
+
+Sinds 2026-12-11 is dit bestand de enige actieve backlog voor RackCheck.nl (het Drive-bestand
+"Blogbacklog - RackCheck en VeiligeMagazijnen.md" is vervallen).
+
+## Automatisering
+
+- Blogmotor (geplande taak, ma/wo/vr ochtend): kiest het eerste geschikte open item in
+  prioriteitsvolgorde, schrijft het artikel en opent een pull request met label `seo-auto`.
+  In dezelfde PR wordt het item afgevinkt met `Gepubliceerd: YYYY-MM-DD -> live-URL`.
+  Tjeerd zet het live door de PR te mergen.
+- Weekanalyse (geplande taak, vrijdag): leest Search Console (Windsor.ai), voegt nieuwe items
+  toe onder "PRIORITEIT 0 - Uit de wekelijkse analyse" (met databron en meetperiode) en past
+  prioriteiten aan.
+- Een open item met de vermelding "Overgeslagen" is geen publicatie-item totdat Tjeerd het
+  expliciet heractiveert.
+- Geen onderwerpen die dezelfde zoekintentie bedienen als VeiligeMagazijnen.nl.
 
 ## Regels
 
@@ -34,6 +49,10 @@ Bestaande pagina's buiten deze routine: `/inspecties/palletstelling`, `/inspecti
 locatiepagina's. **Deze routine maakt hier geen content voor.**
 
 ---
+
+## PRIORITEIT 0 - Uit de wekelijkse analyse
+
+(Nog leeg. Wordt elke vrijdag aangevuld.)
 
 ## PRIORITEIT 1 - Schade, urgentie en veiligheid
 

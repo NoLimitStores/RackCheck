@@ -1,3 +1,8 @@
+> VERVALLEN PER 2026-12-11. De dagelijkse routine die rechtstreeks naar `main` pusht is
+> vervangen door de geplande cloudtaak "SEO blogmotor" (ma/wo/vr, via pull request met label
+> `seo-auto`, live na merge door Tjeerd). De architectuur- en kwaliteitsregels hieronder
+> blijven wel geldig als referentie voor de blogmotor.
+
 # RackCheck.nl dagelijkse kennisbank-publicatieroutine (cloud)
 
 Dit is de instructie die de dagelijkse cloud-routine uitvoert. Zelfstandig; geen bevestiging vragen.
