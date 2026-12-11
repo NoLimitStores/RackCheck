@@ -52,7 +52,53 @@ locatiepagina's. **Deze routine maakt hier geen content voor.**
 
 ## PRIORITEIT 0 - Uit de wekelijkse analyse
 
-(Nog leeg. Wordt elke vrijdag aangevuld.)
+Weekanalyse 2026-12-11. Databron: Google Search Console via Windsor.ai, 13 november t/m
+9 december 2026 (27 dagen; Windsor-proefperiode levert maximaal 30 dagen historie, GSC-data
+t/m 9 december beschikbaar). Volgorde is publicatieprioriteit: hoogste verwachte impact op
+inspectieaanvragen bovenaan.
+
+Afbakening met VeiligeMagazijnen.nl (vastgesteld 2026-12-11): de generieke zoekintentie
+"magazijninspectie / magazijn inspectie" gaat naar VeiligeMagazijnen.nl (homepage daar op
+positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
+
+- [ ] Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?
+  - Prioriteit aangepast 2026-12-11: verplaatst vanuit PRIORITEIT 5 naar bovenaan. Reden: Belgische zoektermen met "rekken" leveren samen ruim 550 vertoningen op zonder passende pagina (zie databron); het grootste niet-bediende zoekcluster van RackCheck.
+  - Primair zoekwoord: stellingkeuring België
+  - Secundaire zoekwoorden: rekkeuring verplicht België, inspectie magazijnrekken Codex, palletrekken keuring, keuring rekken, inspectie rekken, keuring palletrekken, periodieke keuring magazijnrekken, nbn-en 15635
+  - Zoekintentie: informatief (BE-doelgroep)
+  - Eigen invalshoek: Belgische terminologie (rekken, preventieadviseur) en de Codex als kader; daarmee onderscheidend van de Nederlandse artikelen over Arbobesluit 7.4a.
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen t/m 2026-12-09, opgeteld over alle rankende pagina's: "keuring rekken" 200 vertoningen (beste positie 22 op /stellinginspectie/, 85 vertoningen op stellingen-keuren-na-verplaatsing positie 59), "inspectie rekken" 166 vertoningen (meestal positie 30-90), "keuring palletrekken" 82, "keuring magazijnrekken" 62, "periodieke keuring magazijnrekken" 53, "nbn-en15635" 41 (positie 35), 0 klikken.
+  - Overlapcontrole: geen RackCheck-artikel over België (alleen korte alinea in welke-stellingen-keuren en stellingkeuring-huurder-of-verhuurder); VeiligeMagazijnen heeft geen België-artikel (gecontroleerd in src/app/kennisbank). Let op: VeiligeMagazijnen rankt op positie 3,8 voor "nbn-en15635" met nen-en-15635; dit artikel richt zich op de keuringsplicht in België, niet op de norm zelf.
+  - Opmerking: welke-stellingen-keuren en stellingkeuring-huurder-of-verhuurder hebben alleen een korte alinea over België. Bron uitsluitend primair: Codex boek IV (arbeidsmiddelen) via werk.belgie.be / FOD WASO. Let op Belgische terminologie (rekken, preventieadviseur). Geen frequentie of erkenningsplicht noemen die niet in de Codex staat.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/stellingen-keuren-na-verplaatsing/
+  - Probleem: dit artikel vangt generieke hoofdzoektermen op een slechte positie, terwijl /stellinginspectie/ de passende pagina is. Google weet niet welke pagina voor "stelling keuren" moet ranken.
+  - Concrete verbetering: (1) title, H1 en meta strikt op verplaatsing/hermontage houden ("na verplaatsing", "na herinrichting"), generieke formuleringen als "stellingen keuren" zonder context uit title/H1 halen; (2) in de inleiding een duidelijke link naar /stellinginspectie/ met ankertekst "stellingen laten keuren"; (3) FAQ toevoegen voor de vraag "Waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" (positie 7,6) met doorverwijzing naar gebruikte-magazijnstellingen-keuren en inspectie aanvragen.
+  - Primair zoekwoord: stellingen keuren na verplaatsing
+  - Zoekintentie: probleemgedreven
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen t/m 2026-12-09, deze pagina: "stelling keuren" 119 vertoningen positie 90, "keuring stellingen" 114 positie 86, "keuring rekken" 85 positie 59, "keuring stelling" 74 positie 48, "stellingen keuren" 61 positie 87, "waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" 13 positie 7,6; 0 klikken.
+  - Overlapcontrole: geen nieuw artikel; onderhoud van bestaande pagina.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/hoe-vaak-stellingen-keuren/ en https://www.rackcheck.nl/kennisbank/is-stellingkeuring-verplicht/
+  - Probleem: beide pagina's ranken voor dezelfde vraag "keuring stellingen verplicht" en hinderen elkaar (positie 36-68).
+  - Concrete verbetering: is-stellingkeuring-verplicht wordt de pagina voor "keuring stellingen verplicht" / "stellingen keuren verplicht": letterlijke formulering in title, H1 of eerste H2 en een kernantwoord in de eerste alinea. hoe-vaak-stellingen-keuren focust op frequentie ("hoe vaak", "jaarlijks", "periodieke keuring") en linkt voor de verplichting met ankertekst "is stellingkeuring verplicht" door. Geen nieuwe juridische claims; bestaande bronnen (Arbobesluit 7.4a) aanhouden.
+  - Primair zoekwoord: keuring stellingen verplicht
+  - Zoekintentie: informatief / compliance
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen t/m 2026-12-09: "keuring stellingen verplicht" 55 vertoningen positie 68 (hoe-vaak) en 53 vertoningen positie 67 (is-verplicht); "stellingen keuren verplicht" 27 vertoningen positie 36 (hoe-vaak) en 27 positie 50 (is-verplicht); "periodieke keuring magazijnrekken" 6 vertoningen positie 18 (hoe-vaak); 0 klikken.
+  - Overlapcontrole: VeiligeMagazijnen heeft ook is-stellingkeuring-verplicht (positie 81 voor deze zoekterm, 56 vertoningen); RackCheck staat hoger en houdt deze intentie. Geen nieuw artikel.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/
+  - Probleem: zoekopdrachten over reparatie van stellingen landen op positie 14-65 zonder klik; de pagina behandelt herstel, maar niet met de woorden die zoekers gebruiken.
+  - Concrete verbetering: H2 toevoegen of herschrijven met de formulering "Magazijnstelling repareren of herstellen: wat mag?" (herstel met originele onderdelen volgens fabrikant, beoordeling door deskundige, herkeuring), plus FAQ "Wie mag een magazijnstelling repareren?". Geen nieuwe toleranties. Interne link naar staander-rechtbuigen-lassen.
+  - Primair zoekwoord: reparatie magazijnstelling
+  - Secundaire zoekwoorden: repareren magazijnstelling, herstellen magazijnstelling, reparatie stelling, schaderapport magazijn
+  - Zoekintentie: probleemgedreven
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen t/m 2026-12-09, deze pagina: "herstellen magazijnstelling" 3 vertoningen positie 14, "repareren magazijnstelling" 4 positie 31, "reparatie magazijnstelling" 4 positie 50, "keuring stellingen verplicht" 14 positie 32, "magazijnkeuring" 15 positie 29, "schaderapport magazijn" 3 positie 19; /stellinginspectie/ rankt voor dezelfde reparatievragen op positie 12-25.
+  - Overlapcontrole: het overgeslagen item "Mag een beschadigde magazijnstelling worden gerepareerd?" blijft overgeslagen; dit is onderhoud van de bestaande pagina, geen heractivering.
 
 ## PRIORITEIT 1 - Schade, urgentie en veiligheid
 
@@ -364,12 +410,7 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Gewenste CTA: inspectie aanvragen
   - Opmerking: alleen een tabelrij in welke-stellingen-keuren; geen /inspecties-pagina voor dit type. Onderscheid staalconstructie (stellinginspectie) vs onderwagens/aandrijving/beveiligingen (onderhoud volgens fabrikant). Machinerichtlijn/Machineverordening alleen noemen als de bron dat bevestigt.
 
-- [ ] Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?
-  - Primair zoekwoord: stellingkeuring België
-  - Secundaire zoekwoorden: rekkeuring verplicht België, inspectie magazijnrekken Codex, palletrekken keuring
-  - Zoekintentie: informatief (BE-doelgroep)
-  - Gewenste CTA: inspectie aanvragen
-  - Opmerking: welke-stellingen-keuren en stellingkeuring-huurder-of-verhuurder hebben alleen een korte alinea over België. Bron uitsluitend primair: Codex boek IV (arbeidsmiddelen) via werk.belgie.be / FOD WASO. Let op Belgische terminologie (rekken, preventieadviseur). Geen frequentie of erkenningsplicht noemen die niet in de Codex staat.
+- (Verplaatst 2026-12-11) "Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?" staat nu bovenaan onder PRIORITEIT 0, met data uit de weekanalyse. Niet hier opnieuw oppakken.
 
 - [ ] Magazijnstellingen in de RI&E: wat neemt u op?
   - Primair zoekwoord: RI&E magazijnstellingen
