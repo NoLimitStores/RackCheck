@@ -41,7 +41,7 @@ wat-is-een-prses, schadeclassificatie, na-heftruckaanrijding, wat-wordt-gecontro
 belastingbord, kosten-stellinginspectie, aanrijdschade-voorkomen, staander-rechtbuigen-lassen,
 nulinspectie, interne-controle-vs-externe-inspectie, checklist-veilige-magazijnstelling,
 magazijn-voorbereiden-op-inspectie, informatie-in-inspectierapport, hoe-lang-duurt-stellinginspectie,
-liggerborging-ontbreekt, klimmen-in-stelling, doorvalbeveiliging-palletstelling, pallets-plaatsen-in-stelling.
+liggerborging-ontbreekt, klimmen-in-stelling, doorvalbeveiliging-palletstelling, pallets-plaatsen-in-stelling, stellingkeuring-belgie.
 
 Bestaande pagina's buiten deze routine: `/inspecties/palletstelling`, `/inspecties/legbordstelling`,
 `/inspecties/draagarmstelling`, `/regio/[plaats]`, `/stellinginspectie`, `/prijzen`,
@@ -61,7 +61,8 @@ Afbakening met VeiligeMagazijnen.nl (vastgesteld 2026-12-11): de generieke zoeki
 "magazijninspectie / magazijn inspectie" gaat naar VeiligeMagazijnen.nl (homepage daar op
 positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
 
-- [ ] Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?
+- [x] Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?
+  - Gepubliceerd: 2026-12-14 -> https://www.rackcheck.nl/kennisbank/stellingkeuring-belgie/ (live na merge)
   - Prioriteit aangepast 2026-12-11: verplaatst vanuit PRIORITEIT 5 naar bovenaan. Reden: Belgische zoektermen met "rekken" leveren samen ruim 550 vertoningen op zonder passende pagina (zie databron); het grootste niet-bediende zoekcluster van RackCheck.
   - Primair zoekwoord: stellingkeuring België
   - Secundaire zoekwoorden: rekkeuring verplicht België, inspectie magazijnrekken Codex, palletrekken keuring, keuring rekken, inspectie rekken, keuring palletrekken, periodieke keuring magazijnrekken, nbn-en 15635
