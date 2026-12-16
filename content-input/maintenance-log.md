@@ -38,3 +38,12 @@
 - Bronnen geraadpleegd 2026-12-01: Arboportaal, Staatsblad 1998 589 en Arbocatalogus Handel groeit. Let op: wetten.overheid.nl gaf een botcontrole en is deze run niet rechtstreeks geraadpleegd; lidnummers daarom niet in de tekst genoemd.
 - Hoofdafbeelding toegevoegd (waterpas-staander-detail.jpg, nieuw, nog niet in de kennisbank gebruikt). Meta title/description aangescherpt; slug behouden; updated 2026-12-01.
 - Related uitgebreid met interne-controle-vs-externe-inspectie en documenten-magazijnstellingen; inkomende links toegevoegd vanuit interne-controle-vs-externe-inspectie, hoe-vaak-stellingen-keuren, wat-is-een-prses en arbeidsinspectie-magazijn.
+
+## 2026-12-16: stellingen-keuren-na-verplaatsing
+- Reden: backlog PRIORITEIT 0. Het artikel ving generieke zoektermen ("stelling keuren", "keuring stellingen") op positie 48 tot 90, terwijl /stellinginspectie/ daarvoor de passende pagina is (GSC 13 november t/m 9 december 2026).
+- Title, H1 en meta aangescherpt op verplaatsing, verhuizing en herinrichting; slug behouden.
+- Inleiding: link naar /stellinginspectie/ met ankertekst "stellingen laten keuren"; slotsectie linkt naar /inspectie-aanvragen/. Daarvoor kreeg het bloktype "p" een optioneel link-veld, gelijk aan dat van de FAQ.
+- Openingsantwoord ingekort tot onder 60 woorden; de weggelaten details (deskundige, bewijs, belastinggegevens) stonden al in de tekst.
+- FAQ toegevoegd: "Waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" met link naar gebruikte-magazijnstellingen-keuren. FAQ nu 6 vragen.
+- Arbobesluit artikel 7.4a, lid 1 t/m 6, opnieuw gecontroleerd via inview.nl (geldend vanaf 2023-07-01). wetten.overheid.nl was deze run niet bereikbaar. Geen nieuwe juridische claims.
+- Related uitgebreid met stellinginspectie; updated 2026-12-16.

@@ -73,7 +73,8 @@ positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
   - Overlapcontrole: geen RackCheck-artikel over België (alleen korte alinea in welke-stellingen-keuren en stellingkeuring-huurder-of-verhuurder); VeiligeMagazijnen heeft geen België-artikel (gecontroleerd in src/app/kennisbank). Let op: VeiligeMagazijnen rankt op positie 3,8 voor "nbn-en15635" met nen-en-15635; dit artikel richt zich op de keuringsplicht in België, niet op de norm zelf.
   - Opmerking: welke-stellingen-keuren en stellingkeuring-huurder-of-verhuurder hebben alleen een korte alinea over België. Bron uitsluitend primair: Codex boek IV (arbeidsmiddelen) via werk.belgie.be / FOD WASO. Let op Belgische terminologie (rekken, preventieadviseur). Geen frequentie of erkenningsplicht noemen die niet in de Codex staat.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/stellingen-keuren-na-verplaatsing/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/stellingen-keuren-na-verplaatsing/
+  - Gepubliceerd: 2026-12-16 -> https://www.rackcheck.nl/kennisbank/stellingen-keuren-na-verplaatsing/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: dit artikel vangt generieke hoofdzoektermen op een slechte positie, terwijl /stellinginspectie/ de passende pagina is. Google weet niet welke pagina voor "stelling keuren" moet ranken.
   - Concrete verbetering: (1) title, H1 en meta strikt op verplaatsing/hermontage houden ("na verplaatsing", "na herinrichting"), generieke formuleringen als "stellingen keuren" zonder context uit title/H1 halen; (2) in de inleiding een duidelijke link naar /stellinginspectie/ met ankertekst "stellingen laten keuren"; (3) FAQ toevoegen voor de vraag "Waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" (positie 7,6) met doorverwijzing naar gebruikte-magazijnstellingen-keuren en inspectie aanvragen.
   - Primair zoekwoord: stellingen keuren na verplaatsing
