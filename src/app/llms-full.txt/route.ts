@@ -12,6 +12,9 @@ function blockToText(b: Block): string {
     case "h3":
       return `\n### ${b.text}`;
     case "p":
+      return b.link
+        ? `${b.text} ${b.link.label} (${site.url.replace(/\/$/, "")}${b.link.href}).`
+        : b.text;
     case "note":
       return b.text;
     case "ul":

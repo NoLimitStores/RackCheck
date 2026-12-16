@@ -9,7 +9,7 @@
 export type Block =
   | { t: "h2"; text: string }
   | { t: "h3"; text: string }
-  | { t: "p"; text: string }
+  | { t: "p"; text: string; link?: { href: string; label: string } }
   | { t: "ul"; items: string[] }
   | { t: "ol"; items: string[] }
   | { t: "note"; text: string }
@@ -1629,16 +1629,16 @@ export const artikelen: Artikel[] = [
   {
     slug: "stellingen-keuren-na-verplaatsing",
     category: "Inspectie en keuring",
-    title: "Stellingen keuren na verplaatsing of herinrichting",
-    h1: "Stellingen keuren na verplaatsing of herinrichting",
-    metaTitle: "Stelling verplaatst: opnieuw keuren voor ingebruikname?",
+    title: "Magazijnstelling verplaatst: keuring na verplaatsing of herinrichting",
+    h1: "Magazijnstelling verplaatst: keuring na verplaatsing of herinrichting",
+    metaTitle: "Stelling verplaatst? Keuring na verplaatsing of verhuizing",
     metaDescription:
-      "Een verplaatste of herbouwde stelling wordt gekeurd voordat u die weer belast. Lees wat de wet vraagt, wat er wordt gecontroleerd en hoe u dat regelt.",
+      "Stelling verplaatst of magazijn heringericht? Lees wanneer keuring na verplaatsing nodig is, waar op wordt gelet en hoe u dit in het verhuisplan opneemt.",
     excerpt:
       "Wat er verandert als een stelling wordt gedemonteerd en elders opnieuw wordt opgebouwd, wat het Arbobesluit dan vraagt en waar bij de keuring na hermontage op wordt gelet.",
     answer:
-      "Ja, een magazijnstelling die is verplaatst en opnieuw is opgebouwd, laat u keuren voordat u die weer belast. Artikel 7.4a, lid 2, van het Arbobesluit vraagt dat een arbeidsmiddel waarvan de veiligheid afhangt van de wijze van installatie, na elke montage op een nieuwe locatie of een nieuwe plek wordt gekeurd op juiste installatie en goed en veilig functioneren. Dat geldt bij een verhuizing naar een ander pand, maar ook als u een stelling binnen dezelfde hal op een andere plek opbouwt. De keuring wordt uitgevoerd door een deskundige en het schriftelijke bewijs moet op de arbeidsplaats aanwezig zijn. Verandert bij de herbouw ook de opstelling, de vloer of de lading, dan moeten daarnaast de belastinggegevens opnieuw worden bepaald.",
-    updated: "2026-10-06",
+      "Ja, een magazijnstelling die is verplaatst en opnieuw is opgebouwd, laat u keuren voordat u die weer belast. Artikel 7.4a, lid 2, van het Arbobesluit vraagt een keuring na elke montage op een nieuwe locatie of een nieuwe plek. Dat geldt bij een verhuizing naar een ander pand, maar ook binnen dezelfde hal.",
+    updated: "2026-12-16",
     image: {
       src: "/images/praktijk/palletstelling-belastingborden-overkapping.jpg",
       alt: "Pas opgebouwde, nog lege verzinkte palletstelling met verankerde voetplaten en gele belastingborden op de eindjukken, met restmateriaal van de montage op de vloer",
@@ -1647,6 +1647,7 @@ export const artikelen: Artikel[] = [
     blocks: [
       { t: "p", text: "Een magazijn verhuist, een hal wordt opnieuw ingedeeld of een rij stellingen moet een paar meter opschuiven voor een nieuwe rijroute. De stelling zelf is dezelfde, dus het lijkt logisch dat de laatste keuring gewoon blijft gelden. Dat is niet zo. Een stelling ontleent haar veiligheid voor een groot deel aan de manier waarop ze is opgebouwd, en juist dat is na een verplaatsing opnieuw gedaan. Hieronder leest u wat de wet vraagt, wat er bij een verplaatsing kan misgaan en waar bij de keuring na hermontage op wordt gelet." },
       { t: "note", text: "Kort gezegd: de vorige keuring zegt iets over de stelling zoals die toen stond. Na demontage en herbouw is er feitelijk een nieuwe installatie, op een andere vloer en met opnieuw gemaakte verbindingen. Die wordt gekeurd voordat er last op komt." },
+      { t: "p", text: "Dit artikel gaat alleen over stellingen die zijn verplaatst, herbouwd of heringericht. Zoekt u een periodieke keuring voor stellingen die gewoon op hun plek staan, kijk dan bij", link: { href: "/stellinginspectie/", label: "stellingen laten keuren" } },
       { t: "h2", text: "Wat zegt de wet over keuren na verplaatsing?" },
       { t: "p", text: "Een magazijnstelling is een arbeidsmiddel in de zin van het Arbobesluit. De Arbowet en het Arbobesluit noemen stellingen niet apart; de regels voor arbeidsmiddelen in hoofdstuk 7 zijn van toepassing. Voor een verplaatsing zijn vooral deze bepalingen van belang:" },
       { t: "ul", items: [
@@ -1668,7 +1669,7 @@ export const artikelen: Artikel[] = [
         ["Stelling lange tijd opgeslagen en later weer opgebouwd", "Herbouw na een periode buiten gebruik, met kans op transport- en opslagschade", "Onderdelen controleren voor montage, keuring na montage"],
         ["Tweedehands of overgenomen stelling opgebouwd", "Voor u een eerste installatie, met onderdelen met een onbekende geschiedenis", "Merk en type laten vaststellen, belastinggegevens laten bepalen en keuring voor ingebruikname"],
       ] },
-      { t: "h2", text: "Waarom een verplaatste stelling niet dezelfde stelling is" },
+      { t: "h2", text: "Waarom is een verplaatste stelling niet meer dezelfde stelling?" },
       { t: "p", text: "Bij een verplaatsing wordt de stelling tot op onderdeelniveau uit elkaar gehaald, vervoerd en opnieuw in elkaar gezet. Op elk van die stappen kan iets veranderen dat bij de vorige keuring in orde was." },
       { t: "ul", items: [
         "De vloer is anders. De verankering en de draagkracht van de ondergrond horen bij de uitgangspunten van de stelling. Een andere vloer, een ander vloertype of een plek bij een dilatatievoeg of put kan andere eisen stellen aan ankers en voetplaten.",
@@ -1693,7 +1694,8 @@ export const artikelen: Artikel[] = [
       { t: "p", text: "De keuring is een visuele, deskundige beoordeling van opbouw en staat. Het is geen constructieve berekening. Past de aangetroffen opstelling niet bij de belastinggegevens, dan wordt dat als bevinding vastgelegd met het advies de juiste waarden te laten bepalen door de fabrikant, leverancier of een constructeur." },
       { t: "h2", text: "Geldt het oude belastingbord nog?" },
       { t: "p", text: "Alleen als de stelling in dezelfde configuratie is teruggebouwd en de uitgangspunten gelijk zijn gebleven. De toegestane belasting is berekend voor een specifieke combinatie van staander, ligger, liggerhoogtes, aantal niveaus, verankering en vloer. Verandert één daarvan, dan moet worden nagegaan of de waarden nog kloppen. Bij een verhuizing naar een ander pand is de vloer per definitie een andere; leg die vraag daarom altijd voor aan de leverancier of fabrikant. Zijn de gegevens van het systeem niet meer te achterhalen, laat dan een deskundige de onderdelen identificeren voordat u de stelling belast." },
-      { t: "h2", text: "Stappenplan: zo verplaatst u een stelling aantoonbaar veilig" },
+      { t: "h2", text: "Hoe verplaatst u een stelling aantoonbaar veilig?" },
+      { t: "p", text: "Leg de oude opstelling vast, laat vooraf bepalen welke belasting op de nieuwe plek geldt en plan de keuring tussen montage en ingebruikname. In acht stappen:" },
       { t: "ol", items: [
         "Leg voor de demontage de bestaande opstelling vast met foto's, liggerhoogtes, rijindeling en de gegevens van het belastingbord. Bewaar ook het laatste keuringsrapport.",
         "Zoek de montage-instructies van de fabrikant op en bepaal vooraf of de stelling in dezelfde of in een andere configuratie terugkomt.",
@@ -1709,17 +1711,18 @@ export const artikelen: Artikel[] = [
       { t: "p", text: "Dat komt regelmatig voor, zeker na een verhuizing onder tijdsdruk. Laat de keuring dan alsnog zo snel mogelijk uitvoeren. Loop in de tussentijd zelf na of er ankers, liggerborgingen of schoren ontbreken en of het belastingbord past bij wat er staat. Ziet u ontbrekende ankers, niet volledig ingehaakte liggers, zichtbare scheefstand of vervormde onderdelen, ontlast dan de betreffende secties tot een deskundige ze heeft beoordeeld. Een eigen controle vervangt de keuring door een deskundige niet." },
       { t: "h2", text: "Hoe verhoudt dit zich tot de jaarlijkse inspectie?" },
       { t: "p", text: "De keuring na montage en de periodieke keuring zijn twee verschillende verplichtingen uit hetzelfde artikel. De keuring na montage (lid 2) bevestigt dat de stelling op de nieuwe plek goed is opgebouwd. De periodieke keuring (lid 3) volgt de staat van de stelling tijdens het gebruik, in de praktijk minimaal eens per twaalf maanden. De ene vervangt de andere niet. Een keuring na hermontage geeft wel een nieuw, gedocumenteerd startpunt waartegen u latere schade kunt afzetten; in de praktijk wordt dit vaak een nulinspectie genoemd." },
-      { t: "h2", text: "Hoe RackCheck helpt" },
-      { t: "p", text: "RackCheck keurt verplaatste en opnieuw opgebouwde stellingen onafhankelijk van de partij die heeft gemonteerd. We beoordelen opbouw, verankering, borging, onderdelen en belastinggegevens en leggen bevindingen vast met locatie, classificatie en vervolgstap. U ontvangt een rapport dat u als keuringsbewijs op de nieuwe locatie kunt bewaren. De berekening van nieuwe belastingwaarden hoort bij de fabrikant, leverancier of een constructeur; wij geven aan wanneer die nodig is." },
+      { t: "h2", text: "Hoe helpt RackCheck na een verplaatsing?" },
+      { t: "p", text: "RackCheck keurt verplaatste en opnieuw opgebouwde stellingen onafhankelijk van de partij die heeft gemonteerd. We beoordelen opbouw, verankering, borging, onderdelen en belastinggegevens en leggen bevindingen vast met locatie, classificatie en vervolgstap. U ontvangt een rapport dat u als keuringsbewijs op de nieuwe locatie kunt bewaren. De berekening van nieuwe belastingwaarden hoort bij de fabrikant, leverancier of een constructeur; wij geven aan wanneer die nodig is. Is de verhuisdatum bekend, geef die dan meteen door bij uw", link: { href: "/inspectie-aanvragen/", label: "inspectieaanvraag" } },
     ],
     faq: [
+      { q: "Waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?", a: "Montage en keuring zijn twee verschillende opdrachten. De montage laat u uitvoeren door een stellingleverancier of montagebedrijf dat het systeem kent en volgens de instructies van de fabrikant werkt. De keuring volgt daarna op locatie, terwijl de stelling nog leeg is. RackCheck verzorgt die keuring, onafhankelijk van de partij die heeft gemonteerd.", link: { href: "/kennisbank/gebruikte-magazijnstellingen-keuren/", label: "Lees waar u op let bij gebruikte magazijnstellingen" } },
       { q: "Moet een stelling opnieuw worden gekeurd als die alleen binnen de hal is verplaatst?", a: "Ja, als de stelling daarvoor is gedemonteerd en op een andere plek opnieuw is opgebouwd. Artikel 7.4a, lid 2, van het Arbobesluit spreekt van montage op een nieuwe locatie of een nieuwe plek. Ook binnen hetzelfde gebouw zijn de verankering en alle verbindingen dan opnieuw gemaakt." },
       { q: "De stelling is vorige maand nog goedgekeurd. Geldt die keuring na de verhuizing niet meer?", a: "De keuring blijft waardevol als vastlegging van de staat op dat moment, maar zij zegt niets over de nieuwe opbouw. De wet vraagt een keuring na elke montage op een nieuwe plek, los van de datum van de laatste periodieke keuring." },
       { q: "Mogen we de stelling alvast vullen en de keuring later laten doen?", a: "De wet koppelt de keuring aan de montage, en bij een eerste installatie uitdrukkelijk aan het moment voor ingebruikname. Keuren voordat er last op de stelling komt is daarom het uitgangspunt, en ook praktisch: een lege stelling is volledig te beoordelen en eenvoudig te herstellen." },
       { q: "Wie mag de keuring na verplaatsing uitvoeren?", a: "Volgens artikel 7.4a, lid 5, een deskundige natuurlijke persoon, rechtspersoon of instelling. De wet noemt geen specifiek diploma. Een onafhankelijke inspecteur heeft als voordeel dat het montagewerk wordt beoordeeld door een andere partij dan de monteur.", link: { href: "/kennisbank/wie-mag-stellingen-inspecteren/", label: "Lees wie stellingen mag inspecteren" } },
       { q: "Moet het belastingbord na een verhuizing worden vervangen?", a: "Niet altijd. Is de stelling in dezelfde configuratie teruggebouwd en bevestigt de leverancier of fabrikant dat de waarden ook op de nieuwe vloer gelden, dan kan het bord blijven. Bij andere liggerhoogtes, een andere rijindeling of andere onderdelen zijn nieuwe gegevens en een nieuw bord nodig.", link: { href: "/kennisbank/draagkrachtberekening-stelling-aanpassen/", label: "Lees wanneer een nieuwe draagkrachtberekening nodig is" } },
     ],
-    related: ["nulinspectie", "draagkrachtberekening-stelling-aanpassen", "losse-vloerankers-magazijnstelling", "gebruikte-magazijnstellingen-keuren"],
+    related: ["stellinginspectie", "nulinspectie", "draagkrachtberekening-stelling-aanpassen", "losse-vloerankers-magazijnstelling", "gebruikte-magazijnstellingen-keuren"],
   },
   {
     slug: "gebruikte-magazijnstellingen-keuren",

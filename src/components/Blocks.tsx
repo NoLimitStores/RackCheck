@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Block } from "@/lib/kennisbank";
 import { Note } from "@/components/AnswerBox";
 
@@ -12,7 +13,17 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
           case "h3":
             return <h3 key={i}>{block.text}</h3>;
           case "p":
-            return <p key={i}>{block.text}</p>;
+            return (
+              <p key={i}>
+                {block.text}
+                {block.link && (
+                  <>
+                    {" "}
+                    <Link href={block.link.href}>{block.link.label}</Link>.
+                  </>
+                )}
+              </p>
+            );
           case "ul":
             return (
               <ul key={i}>
