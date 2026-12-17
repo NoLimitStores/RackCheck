@@ -312,8 +312,8 @@ export default function Page() {
             <RelatedContent
               title="Ook interessant"
               items={[
+                { title: "Hovuma-stellingen inspecteren", href: "/inspectie-hovuma-stellingen/", desc: "Periodieke inspectie van uw Hovuma-stellingen." },
                 { title: "Palletstelling inspecteren", href: "/inspecties/palletstelling/", desc: "De hoofdvorm van opslag en de controlepunten." },
-                { title: "Onafhankelijke inspectie", href: "/onafhankelijke-stellinginspectie/", desc: "Beoordeling zonder verkoopbelang." },
                 { title: "Prijzen", href: "/prijzen/", desc: "Wat een inspectie kost." },
               ]}
             />

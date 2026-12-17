@@ -18,6 +18,7 @@ const pages: Record<string, { title: string; href: string; desc?: string }> = {
   "inrijstelling": { title: "Inrijstelling laten keuren", href: "/inspecties/inrijstelling/" },
   "bordes-entresolvloer": { title: "Bordes of entresolvloer keuren", href: "/inspecties/bordes-entresolvloer/" },
   "tweedehands-hovuma-stellingen": { title: "Tweedehands Hovuma-stellingen", href: "/tweedehands-hovuma-stellingen/", desc: "Inspectie van gebruikte Hovuma-stellingen." },
+  "inspectie-hovuma-stellingen": { title: "Hovuma-stellingen inspecteren", href: "/inspectie-hovuma-stellingen/", desc: "Onafhankelijke inspectie van Hovuma-palletstellingen." },
 };
 
 /** Zet een lijst met slugs om naar RelatedItems (artikel of vaste pagina). */

@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/oplossingen/",
     "/regio/",
     "/tweedehands-hovuma-stellingen/",
+    "/inspectie-hovuma-stellingen/",
     "/belastingbord/",
     "/privacy/",
     "/stelling-aangereden/",
