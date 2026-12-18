@@ -93,6 +93,21 @@ positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
   - Databron: GSC 27 dagen t/m 2026-12-09: "keuring stellingen verplicht" 55 vertoningen positie 68 (hoe-vaak) en 53 vertoningen positie 67 (is-verplicht); "stellingen keuren verplicht" 27 vertoningen positie 36 (hoe-vaak) en 27 positie 50 (is-verplicht); "periodieke keuring magazijnrekken" 6 vertoningen positie 18 (hoe-vaak); 0 klikken.
   - Overlapcontrole: VeiligeMagazijnen heeft ook is-stellingkeuring-verplicht (positie 81 voor deze zoekterm, 56 vertoningen); RackCheck staat hoger en houdt deze intentie. Geen nieuw artikel.
 
+Weekanalyse 2026-12-18. Databron: Google Search Console via Windsor.ai, 19 november t/m 16 december
+2026 (28 dagen). Vijf items toegevoegd, allemaal onderhoud van bestaande pagina's via een pull request:
+de data laat nu geen nieuw onderwerp zien dat RackCheck nog niet heeft. Volgorde is prioriteit.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/stellinginspectie/
+  - Probleem: de belangrijkste aanvraagpagina staat voor koopgerichte zoekopdrachten net buiten of onderaan pagina 1, zonder klikken op die termen.
+  - Concrete verbetering: (1) een H2 "Magazijnstellingen of rekken laten inspecteren" met in de eerste zin de woorden die zoekers gebruiken (stellingen, rekken, magazijnstelling inspectie); (2) een korte alinea voor Belgische bezoekers met link naar /kennisbank/stellingkeuring-belgie/ en /regio/antwerpen/; (3) een FAQ "Beoordeelt RackCheck ook of een stelling gerepareerd kan worden?" met link naar /kennisbank/magazijnstelling-afgekeurd/. Duidelijk houden dat RackCheck zelf geen herstel verkoopt.
+  - Primair zoekwoord: stellingen inspectie
+  - Secundaire zoekwoorden: magazijnstelling inspectie, inspectie palletstellingen, keuring rekken, repareren magazijnstelling, herstellen magazijnstelling
+  - Zoekintentie: commercieel; een inspectie regelen
+  - Eigen invalshoek: onafhankelijke beoordeling zonder verkoopbelang
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "stellingen inspectie" 18 vertoningen positie 9,4; "magazijnstelling inspectie" 12 positie 13,8; "keuring rekken" 46 positie 26; "inspectie palletstellingen" 26 positie 62; "herstellen magazijnstelling" 5 positie 13,4; "repareren magazijnstelling" 4 positie 12,8.
+  - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen VM-029 richt zich op "magazijn keuren" en "magazijnstellingen keuren"; deze pagina houdt "inspectie" en "rekken".
+
 - [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/
   - Probleem: zoekopdrachten over reparatie van stellingen landen op positie 14-65 zonder klik; de pagina behandelt herstel, maar niet met de woorden die zoekers gebruiken.
   - Concrete verbetering: H2 toevoegen of herschrijven met de formulering "Magazijnstelling repareren of herstellen: wat mag?" (herstel met originele onderdelen volgens fabrikant, beoordeling door deskundige, herkeuring), plus FAQ "Wie mag een magazijnstelling repareren?". Geen nieuwe toleranties. Interne link naar staander-rechtbuigen-lassen.
@@ -102,6 +117,51 @@ positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
   - Gewenste CTA: inspectie aanvragen
   - Databron: GSC 27 dagen t/m 2026-12-09, deze pagina: "herstellen magazijnstelling" 3 vertoningen positie 14, "repareren magazijnstelling" 4 positie 31, "reparatie magazijnstelling" 4 positie 50, "keuring stellingen verplicht" 14 positie 32, "magazijnkeuring" 15 positie 29, "schaderapport magazijn" 3 positie 19; /stellinginspectie/ rankt voor dezelfde reparatievragen op positie 12-25.
   - Overlapcontrole: het overgeslagen item "Mag een beschadigde magazijnstelling worden gerepareerd?" blijft overgeslagen; dit is onderhoud van de bestaande pagina, geen heractivering.
+  - Update 2026-12-18: de pagina had 91 vertoningen in de week van 10 t/m 16 december (week ervoor 28), gemiddelde positie 14,5. GSC 28 dagen t/m 2026-12-16: "magazijnkeuring" 28 vertoningen positie 15,6; "keuring stellingen verplicht" 14 positie 15,1; "repareren magazijnstelling" 5 positie 27. Urgentie van dit item neemt dus toe.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/wie-mag-stellingen-inspecteren/
+  - Probleem: de pagina stijgt (103 vertoningen in de week van 10 t/m 16 december tegen 46 in de week ervoor, gemiddelde positie van 45 naar 24), maar krijgt geen klikken.
+  - Concrete verbetering: (1) een H2 "Wat doet een magazijninspecteur?" met een kort, direct antwoord; (2) in de meta description het antwoord zelf noemen (een deskundige, door u als werkgever gekozen) in plaats van alleen de vraag; (3) halverwege de tekst een link naar /stellinginspectie/ met ankertekst "stellingen laten keuren". Geen diploma- of certificaateis toevoegen: de wet noemt die niet.
+  - Primair zoekwoord: magazijn inspecteur
+  - Secundaire zoekwoorden: magazijnkeuring, periodieke magazijn inspectie, wie mag stellingen keuren
+  - Zoekintentie: oriënterend; een geschikte inspecteur kiezen
+  - Eigen invalshoek: kiezen op deskundigheid en onafhankelijkheid
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "magazijn inspecteur" 12 vertoningen positie 17; "magazijnkeuring" 14 positie 11; "periodieke magazijn inspectie" 12 positie 12; "stelling keuren" 23 positie 24; "stellingen keuren" 12 positie 19; 0 klikken op deze termen.
+  - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen wie-mag-stellingen-keuren krijgt de invalshoek "keurmeester" en "cursus" (VM-036).
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/bordes-entresolvloer/
+  - Probleem: zichtbaar op pagina 1, maar geen klikken. Titel en meta gebruiken "laten keuren", zoekers gebruiken "inspectie". De gemiddelde positie zakte van 4 (3 t/m 9 december) naar 17 (10 t/m 16 december).
+  - Concrete verbetering: (1) title met "Bordes inspectie" vooraan; (2) FAQ met de letterlijke vraag "Wat houdt een periodieke inspectie van een entresolvloer in?", beantwoord met de bestaande inspectiepunten; (3) FAQ "Hoe vaak moet een entresolvloer worden gekeurd?", alleen met een antwoord dat uit Arbobesluit 7.4a volgt en zonder vaste termijn als wettelijke eis.
+  - Primair zoekwoord: bordes inspectie
+  - Secundaire zoekwoorden: inspectie bordes, periodieke inspectie entresolvloer
+  - Zoekintentie: commercieel; een inspectie van een tussenvloer regelen
+  - Eigen invalshoek: constructie en personenveiligheid in een inspectieronde
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "bordes inspecties" 37 vertoningen positie 2; "inspectie bordes" 23 positie 5,1; "wat houdt een periodieke inspectie van een logistieke entresolvloer precies in?" 20 positie 7,1; "wie zijn de beste specialisten voor het keuren en onderhouden van bestaande stalen entresolvloeren?" 7 positie 1; 0 klikken.
+  - Overlapcontrole: het overgeslagen item "Entresolvloer en bordes" blijft overgeslagen. VeiligeMagazijnen entresolvloer-keuren beantwoordt of keuren moet; deze pagina verkoopt de inspectie.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/regio/antwerpen/
+  - Probleem: de regiopagina staat rond pagina 1 voor Antwerpse zoekopdrachten, zonder klikken. Een deel daarvan zoekt stellingen om te kopen; titel en inleiding moeten dus direct duidelijk maken dat het om keuring gaat.
+  - Concrete verbetering: (1) een H2 "Magazijnstellingen laten keuren in de haven van Antwerpen, Turnhout en omgeving"; (2) een link naar /kennisbank/stellingkeuring-belgie/; (3) een FAQ "Komt RackCheck ook in Turnhout?" (Turnhout staat al in de lijst met omliggende plaatsen). Geen reistijden, klanten of lokale vestiging verzinnen.
+  - Primair zoekwoord: magazijnstellingen keuren Antwerpen
+  - Secundaire zoekwoorden: magazijnstellingen haven antwerpen, stellingen keuren turnhout, magazijn keuren
+  - Zoekintentie: lokaal en deels commercieel
+  - Eigen invalshoek: havenlogistiek en de Belgische regels
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "magazijnstellingen haven antwerpen" 46 vertoningen positie 9,8; "magazijnstellingen antwerpen" 35 positie 8,1; "stellingen keuren turnhout" 14 positie 16,4; "magazijn keuren" 11 positie 17,5; "keuren magazijnstellingen" 8 positie 18,6; 0 klikken.
+  - Overlapcontrole: geen nieuw artikel; stellingkeuring-belgie behandelt de regels, deze pagina de dienst in de regio. VeiligeMagazijnen heeft geen regiopagina Antwerpen in de GSC-data.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/inrijstelling/
+  - Probleem: veel vertoningen maar een lage positie. De zoekterm is algemeen, terwijl de pagina alleen over keuren lijkt te gaan. Laagste prioriteit van deze ronde, omdat een deel van de zoekers wil kopen.
+  - Concrete verbetering: (1) de bestaande alinea Gebruikssituatie laten beginnen met een definitie van een inrijstelling in een of twee zinnen; (2) de FAQ over drive-in en drive-through hoger plaatsen; (3) een link naar /kennisbank/aanrijdschade-voorkomen/. Geen koopadvies.
+  - Primair zoekwoord: inrijstelling
+  - Secundaire zoekwoorden: inrijstellingen, drive-in stelling
+  - Zoekintentie: informatief, met doorstroom naar inspectie
+  - Eigen invalshoek: waar schade in de rijgang ontstaat en onopgemerkt blijft
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "inrijstelling" 212 vertoningen positie 42; "inrijstellingen" 113 positie 62; 0 klikken.
+  - Overlapcontrole: het overgeslagen item "Inrijstellingen (drive-in) inspecteren" blijft overgeslagen. Geen eigen pagina over dit type op VeiligeMagazijnen.
 
 ## PRIORITEIT 1 - Schade, urgentie en veiligheid
 
@@ -415,20 +475,6 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
 
 - (Verplaatst 2026-12-11) "Stellingkeuring in België: wat zegt de Codex over het welzijn op het werk?" staat nu bovenaan onder PRIORITEIT 0, met data uit de weekanalyse. Niet hier opnieuw oppakken.
 
-- [ ] Magazijnstellingen in de RI&E: wat neemt u op?
-  - Primair zoekwoord: RI&E magazijnstellingen
-  - Secundaire zoekwoorden: risico-inventarisatie stellingen, plan van aanpak magazijn, RI&E palletstelling
-  - Zoekintentie: informatief (compliance)
-  - Gewenste CTA: vrijblijvend advies aanvragen
-  - Opmerking: arbeidsinspectie-magazijn noemt de RI&E alleen als controlepunt; hoe-vaak-stellingen-keuren noemt vastleggen in RI&E. Hier focus op concrete risico's en maatregelen voor stellingen in RI&E en plan van aanpak. Bron: Arbowet art. 5, Arboportaal RI&E, RI&E-instrumenten (alleen noemen als ze bestaan).
-
-- [ ] Stellingschade melden: hoe richt u een meldprocedure in?
-  - Primair zoekwoord: stellingschade melden
-  - Secundaire zoekwoorden: meldprocedure aanrijdschade, schade stelling melden medewerkers, schaderegistratie magazijn
-  - Zoekintentie: informatief / organisatorisch
-  - Gewenste CTA: vrijblijvend advies aanvragen
-  - Opmerking: raakvlak na-heftruckaanrijding (acute stappen), aanrijdschade-voorkomen ("melden zonder schuldvraag") en wat-is-een-prses. Hier focus op het proces: wie meldt, hoe, registratie, opvolging door PRSES. Bron: Arbowet art. 8 (voorlichting), NEN-EN 15635 rol PRSES (benoemen, niet citeren). Geen statistieken verzinnen.
-
 - [ ] Medewerkers instrueren over veilig stellinggebruik: wat moet erin?
   - Primair zoekwoord: instructie stellinggebruik medewerkers
   - Secundaire zoekwoorden: toolbox magazijnstelling, voorlichting stellingen Arbowet, heftruckchauffeur instructie stelling
@@ -442,3 +488,19 @@ tijdens de run actueel worden gecontroleerd; niets uit deze notities is al gever
   - Zoekintentie: informatief
   - Gewenste CTA: inspectie aanvragen
   - Opmerking: roest-corrosie-magazijnstelling noemt koelcellen alleen bij condens. Alleen publiceren als er een betrouwbare primaire of fabrikantbron is voor de aandachtspunten; anders overslaan met reden. Geen materiaal- of temperatuurgrenzen verzinnen.
+
+- [ ] Stellingschade melden: hoe richt u een meldprocedure in?
+  - Primair zoekwoord: stellingschade melden
+  - Secundaire zoekwoorden: meldprocedure aanrijdschade, schade stelling melden medewerkers, schaderegistratie magazijn
+  - Zoekintentie: informatief / organisatorisch
+  - Gewenste CTA: vrijblijvend advies aanvragen
+  - Opmerking: raakvlak na-heftruckaanrijding (acute stappen), aanrijdschade-voorkomen ("melden zonder schuldvraag") en wat-is-een-prses. Hier focus op het proces: wie meldt, hoe, registratie, opvolging door PRSES. Bron: Arbowet art. 8 (voorlichting), NEN-EN 15635 rol PRSES (benoemen, niet citeren). Geen statistieken verzinnen.
+  - Prioriteit aangepast 2026-12-18: naar onderen verplaatst. Reden: VeiligeMagazijnen heeft al stellingschade-melden en stellingschade-melden-medewerkers met dezelfde zoekintentie (samen 2 vertoningen in 28 dagen t/m 2026-12-16). Alleen oppakken met een duidelijk andere intentie, anders overslaan met reden.
+
+- [ ] Magazijnstellingen in de RI&E: wat neemt u op?
+  - Primair zoekwoord: RI&E magazijnstellingen
+  - Secundaire zoekwoorden: risico-inventarisatie stellingen, plan van aanpak magazijn, RI&E palletstelling
+  - Zoekintentie: informatief (compliance)
+  - Gewenste CTA: vrijblijvend advies aanvragen
+  - Opmerking: arbeidsinspectie-magazijn noemt de RI&E alleen als controlepunt; hoe-vaak-stellingen-keuren noemt vastleggen in RI&E. Hier focus op concrete risico's en maatregelen voor stellingen in RI&E en plan van aanpak. Bron: Arbowet art. 5, Arboportaal RI&E, RI&E-instrumenten (alleen noemen als ze bestaan).
+  - Prioriteit aangepast 2026-12-18: naar onderen verplaatst. Reden: VeiligeMagazijnen publiceerde op 2026-12-16 rie-magazijn met dezelfde zoekintentie, en er zijn voor RackCheck geen vertoningen op RI&E-termen in de GSC-data (28 dagen t/m 2026-12-16). Alleen oppakken met een duidelijk andere intentie, anders overslaan met reden.
