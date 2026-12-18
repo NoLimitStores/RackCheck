@@ -47,3 +47,10 @@
 - FAQ toegevoegd: "Waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" met link naar gebruikte-magazijnstellingen-keuren. FAQ nu 6 vragen.
 - Arbobesluit artikel 7.4a, lid 1 t/m 6, opnieuw gecontroleerd via inview.nl (geldend vanaf 2023-07-01). wetten.overheid.nl was deze run niet bereikbaar. Geen nieuwe juridische claims.
 - Related uitgebreid met stellinginspectie; updated 2026-12-16.
+
+## 2026-12-18: is-stellingkeuring-verplicht en hoe-vaak-stellingen-keuren
+- Reden: backlog PRIORITEIT 0. Beide pagina's rankten voor "keuring stellingen verplicht" (positie 67 en 68) en hinderden elkaar (GSC 13 november t/m 9 december 2026).
+- is-stellingkeuring-verplicht is nu de pagina voor de verplichting: zoekterm in H1, meta title en openingsantwoord, dat nu met "Ja" begint en direct nuanceert. Nieuw: tabel met keuringsmomenten, tabel met de status van wet, toelichting en norm, stappenplan voor bewijs, bronnen. FAQ van 2 naar 5 vragen.
+- hoe-vaak-stellingen-keuren gaat nu alleen over frequentie: algemene uitleg over de keuringsplicht en de FAQ "wettelijk verplicht" verwijderd, link "is stellingkeuring verplicht" in de inleiding, nieuwe FAQ over de volgende periodieke keuring. De termijn van minimaal eens per 12 maanden is ongewijzigd.
+- Bronnen geraadpleegd 2026-12-18: Arbobesluit artikel 7.4a via Inview (geldend vanaf 2023-07-01), Arboportaal en Staatsblad 1998, 589. wetten.overheid.nl gaf een botcontrole. Geen nieuwe wettelijke verplichtingen of frequenties toegevoegd.
+- Related uitgebreid met is-stellingkeuring-verplicht waar die link ontbrak. Slugs en hoofdafbeeldingen behouden; updated 2026-12-18.
