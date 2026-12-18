@@ -83,7 +83,8 @@ positie 16; hier positie 24-92). RackCheck maakt daar geen nieuw artikel voor.
   - Databron: GSC 27 dagen t/m 2026-12-09, deze pagina: "stelling keuren" 119 vertoningen positie 90, "keuring stellingen" 114 positie 86, "keuring rekken" 85 positie 59, "keuring stelling" 74 positie 48, "stellingen keuren" 61 positie 87, "waar kan ik tweedehands palletstellingen laten keuren en monteren op locatie?" 13 positie 7,6; 0 klikken.
   - Overlapcontrole: geen nieuw artikel; onderhoud van bestaande pagina.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/hoe-vaak-stellingen-keuren/ en https://www.rackcheck.nl/kennisbank/is-stellingkeuring-verplicht/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/hoe-vaak-stellingen-keuren/ en https://www.rackcheck.nl/kennisbank/is-stellingkeuring-verplicht/
+  - Gepubliceerd: 2026-12-18 -> https://www.rackcheck.nl/kennisbank/is-stellingkeuring-verplicht/ en https://www.rackcheck.nl/kennisbank/hoe-vaak-stellingen-keuren/ (live na merge; onderhoud van bestaande pagina's)
   - Probleem: beide pagina's ranken voor dezelfde vraag "keuring stellingen verplicht" en hinderen elkaar (positie 36-68).
   - Concrete verbetering: is-stellingkeuring-verplicht wordt de pagina voor "keuring stellingen verplicht" / "stellingen keuren verplicht": letterlijke formulering in title, H1 of eerste H2 en een kernantwoord in de eerste alinea. hoe-vaak-stellingen-keuren focust op frequentie ("hoe vaak", "jaarlijks", "periodieke keuring") en linkt voor de verplichting met ankertekst "is stellingkeuring verplicht" door. Geen nieuwe juridische claims; bestaande bronnen (Arbobesluit 7.4a) aanhouden.
   - Primair zoekwoord: keuring stellingen verplicht
