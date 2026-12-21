@@ -54,3 +54,12 @@
 - hoe-vaak-stellingen-keuren gaat nu alleen over frequentie: algemene uitleg over de keuringsplicht en de FAQ "wettelijk verplicht" verwijderd, link "is stellingkeuring verplicht" in de inleiding, nieuwe FAQ over de volgende periodieke keuring. De termijn van minimaal eens per 12 maanden is ongewijzigd.
 - Bronnen geraadpleegd 2026-12-18: Arbobesluit artikel 7.4a via Inview (geldend vanaf 2023-07-01), Arboportaal en Staatsblad 1998, 589. wetten.overheid.nl gaf een botcontrole. Geen nieuwe wettelijke verplichtingen of frequenties toegevoegd.
 - Related uitgebreid met is-stellingkeuring-verplicht waar die link ontbrak. Slugs en hoofdafbeeldingen behouden; updated 2026-12-18.
+
+## 2026-12-21: /stellinginspectie/ (dienstpagina)
+- Reden: backlog PRIORITEIT 0 (weekanalyse 2026-12-18). De aanvraagpagina stond voor "stellingen inspectie" (positie 9,4) en "magazijnstelling inspectie" (positie 13,8) net op of onder de rand van pagina 1, zonder klikken (GSC 28 dagen t/m 2026-12-16).
+- Nieuwe H2 "Magazijnstellingen of rekken laten inspecteren" met de zoekwoorden stellingen, rekken en magazijnstelling inspectie in de eerste zin, plus link naar /inspectie-aanvragen/ en /werkwijze/.
+- Nieuwe H3 "Rekken keuren in België" met links naar /kennisbank/stellingkeuring-belgie/ en /regio/antwerpen/.
+- FAQ toegevoegd: "Beoordeelt RackCheck ook of een stelling gerepareerd kan worden?" (link magazijnstelling-afgekeurd) en "Inspecteert RackCheck ook rekken in België?" (link stellingkeuring-belgie). FAQ nu 6 vragen.
+- Meta description herschreven (stellingen, rekken, Nederland en België); Service-schema areaServed uitgebreid met België (werkgebied volgens src/lib/site.ts). Title en H1 ongewijzigd.
+- Afwijking van de backlognotitie: die vroeg te vermelden dat RackCheck zelf geen herstel verkoopt. /werkwijze/ en src/lib/content.ts zeggen dat een herstelvoorstel na de inspectie in een apart traject kan volgen. De tekst volgt de bestaande site: beoordeling los van herstelverkoop, herstelvoorstel pas daarna.
+- Geen nieuwe juridische claims. Arbobesluit 7.4a ter controle bekeken via Inview (geldend vanaf 2023-07-01).

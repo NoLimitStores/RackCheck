@@ -1,10 +1,10 @@
 {
   "publicationFrequency": "daily",
-  "lastSuccessfulRun": "2026-12-18",
+  "lastSuccessfulRun": "2026-12-21",
   "lastActionType": "maintenance",
   "newArticlesSinceMaintenance": 0,
   "totalNewArticles": 25,
-  "totalMaintenanceUpdates": 7,
+  "totalMaintenanceUpdates": 8,
   "lastPublishedUrl": "https://www.rackcheck.nl/kennisbank/stellingkeuring-belgie/",
-  "lastMaintenanceUrl": "https://www.rackcheck.nl/kennisbank/is-stellingkeuring-verplicht/"
+  "lastMaintenanceUrl": "https://www.rackcheck.nl/stellinginspectie/"
 }

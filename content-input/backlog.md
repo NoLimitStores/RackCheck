@@ -97,7 +97,8 @@ Weekanalyse 2026-12-18. Databron: Google Search Console via Windsor.ai, 19 novem
 2026 (28 dagen). Vijf items toegevoegd, allemaal onderhoud van bestaande pagina's via een pull request:
 de data laat nu geen nieuw onderwerp zien dat RackCheck nog niet heeft. Volgorde is prioriteit.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/stellinginspectie/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/stellinginspectie/
+  - Gepubliceerd: 2026-12-21 -> https://www.rackcheck.nl/stellinginspectie/ (live na merge; onderhoud van bestaande pagina. Afwijking van de backlognotitie: RackCheck biedt volgens /werkwijze/ en de FAQ op de homepage wel een herstelvoorstel aan in een apart traject na de inspectie; de pagina zegt daarom dat de beoordeling losstaat van herstelverkoop, niet dat RackCheck geen herstel verkoopt)
   - Probleem: de belangrijkste aanvraagpagina staat voor koopgerichte zoekopdrachten net buiten of onderaan pagina 1, zonder klikken op die termen.
   - Concrete verbetering: (1) een H2 "Magazijnstellingen of rekken laten inspecteren" met in de eerste zin de woorden die zoekers gebruiken (stellingen, rekken, magazijnstelling inspectie); (2) een korte alinea voor Belgische bezoekers met link naar /kennisbank/stellingkeuring-belgie/ en /regio/antwerpen/; (3) een FAQ "Beoordeelt RackCheck ook of een stelling gerepareerd kan worden?" met link naar /kennisbank/magazijnstelling-afgekeurd/. Duidelijk houden dat RackCheck zelf geen herstel verkoopt.
   - Primair zoekwoord: stellingen inspectie

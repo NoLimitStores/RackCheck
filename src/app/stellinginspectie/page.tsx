@@ -20,7 +20,7 @@ import { CheckIcon, ArrowRightIcon } from "@/components/Icons";
 export const metadata: Metadata = {
   title: "Stellinginspectie: onafhankelijke keuring van magazijnstellingen",
   description:
-    "RackCheck voert onafhankelijke stellinginspecties uit conform NEN-EN 15635. Wat wordt gecontroleerd, wanneer inspectie nodig is en wat er in het rapport staat.",
+    "Stellingen of rekken laten inspecteren? RackCheck inspecteert magazijnstellingen onafhankelijk volgens NEN-EN 15635, in Nederland en België.",
   alternates: pageAlternates("inspection"),
 };
 
@@ -29,6 +29,16 @@ const faq = [
   { q: "Hoe lang duurt een inspectie?", a: "Van ongeveer twee uur voor een klein magazijn tot een volledige dag voor een zeer groot of complex magazijn. De duur hangt af van de omvang, het aantal stellingen en de bereikbaarheid." },
   { q: "Moet de operatie stilliggen?", a: "In de meeste gevallen niet. De inspecteur stemt de route af op uw magazijn. Alleen bij acuut gevaar vragen we een sectie tijdelijk vrij te maken." },
   { q: "Ontvang ik een certificaat of sticker?", a: "U ontvangt een inspectierapport met de bevindingen en de vervolgstappen. Dat rapport onderbouwt uw dossier en uw zorgplicht." },
+  {
+    q: "Beoordeelt RackCheck ook of een stelling gerepareerd kan worden?",
+    a: "Ja. Het rapport maakt per bevinding onderscheid tussen wat gerepareerd kan worden, wat is afgekeurd en vervangen moet worden en algemene veiligheidsopmerkingen. Die beoordeling staat los van herstelverkoop: een eventueel herstelvoorstel volgt pas na de inspectie, in een apart traject. Na herstel kunnen we de sectie opnieuw beoordelen.",
+    link: { href: "/kennisbank/magazijnstelling-afgekeurd/", label: "Wat te doen als een stelling is afgekeurd" },
+  },
+  {
+    q: "Inspecteert RackCheck ook rekken in België?",
+    a: "Ja. RackCheck inspecteert magazijnstellingen en rekken in Nederland en België. Voor Belgische vestigingen gelden de regels voor arbeidsmiddelen uit de Codex over het welzijn op het werk.",
+    link: { href: "/kennisbank/stellingkeuring-belgie/", label: "Stellingkeuring in België" },
+  },
 ];
 
 const serviceSchema = {
@@ -37,7 +47,10 @@ const serviceSchema = {
   name: "Stellinginspectie",
   serviceType: "Inspectie van magazijnstellingen",
   provider: { "@type": "ProfessionalService", name: site.name, url: site.url },
-  areaServed: { "@type": "Country", name: "Nederland" },
+  areaServed: [
+    { "@type": "Country", name: "Nederland" },
+    { "@type": "Country", name: "België" },
+  ],
   description:
     "Onafhankelijke inspectie van magazijnstellingen conform NEN-EN 15635, met een helder rapport en concrete vervolgstappen.",
 };
@@ -63,6 +76,34 @@ export default function Page() {
               worden, wat is afgekeurd en vervangen moet worden en welke algemene
               veiligheidspunten er zijn.
             </AnswerBox>
+            <h2>Magazijnstellingen of rekken laten inspecteren</h2>
+            <p>
+              Wilt u uw stellingen of rekken laten inspecteren, dan beoordeelt RackCheck
+              tijdens een magazijnstelling inspectie palletstellingen, legbordstellingen,
+              draagarmstellingen en bordessen op schade, montage, verankering,
+              liggerborging en belastinggegevens. U geeft de omvang en de locatie door
+              via de <Link href="/inspectie-aanvragen/">inspectieaanvraag</Link>, wij
+              stemmen de planning met u af en u ontvangt een rapport met per bevinding
+              de locatie en de vervolgstap.
+            </p>
+            <p>
+              De inspectie beoordeelt ook of een beschadigde stelling gerepareerd kan
+              worden. Die beoordeling staat los van herstelverkoop: tijdens de inspectie
+              verkopen we geen onderdelen of herstel. Een eventueel herstelvoorstel volgt
+              pas daarna, in een apart traject, en herstel gebeurt met onderdelen die
+              passen bij het merk en systeem. Na herstel kunnen we de sectie opnieuw
+              beoordelen. Meer hierover leest u op de pagina{" "}
+              <Link href="/werkwijze/">werkwijze</Link>.
+            </p>
+            <h3>Rekken keuren in België</h3>
+            <p>
+              Ook voor vestigingen in België kunt u bij ons terecht. Daar geldt niet het
+              Nederlandse Arbobesluit maar de Codex over het welzijn op het werk. Wat de
+              Codex vraagt voor de controle van magazijnrekken leest u in{" "}
+              <Link href="/kennisbank/stellingkeuring-belgie/">stellingkeuring in België</Link>.
+              Voor de havenregio zie{" "}
+              <Link href="/regio/antwerpen/">stellinginspectie in Antwerpen</Link>.
+            </p>
             <h2>Waarom een onafhankelijke inspectie?</h2>
             <p>
               Magazijnstellingen dragen dag in dag uit zware lasten en krijgen te maken
