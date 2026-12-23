@@ -109,7 +109,8 @@ de data laat nu geen nieuw onderwerp zien dat RackCheck nog niet heeft. Volgorde
   - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "stellingen inspectie" 18 vertoningen positie 9,4; "magazijnstelling inspectie" 12 positie 13,8; "keuring rekken" 46 positie 26; "inspectie palletstellingen" 26 positie 62; "herstellen magazijnstelling" 5 positie 13,4; "repareren magazijnstelling" 4 positie 12,8.
   - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen VM-029 richt zich op "magazijn keuren" en "magazijnstellingen keuren"; deze pagina houdt "inspectie" en "rekken".
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/
+  - Gepubliceerd: 2026-12-23 -> https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: zoekopdrachten over reparatie van stellingen landen op positie 14-65 zonder klik; de pagina behandelt herstel, maar niet met de woorden die zoekers gebruiken.
   - Concrete verbetering: H2 toevoegen of herschrijven met de formulering "Magazijnstelling repareren of herstellen: wat mag?" (herstel met originele onderdelen volgens fabrikant, beoordeling door deskundige, herkeuring), plus FAQ "Wie mag een magazijnstelling repareren?". Geen nieuwe toleranties. Interne link naar staander-rechtbuigen-lassen.
   - Primair zoekwoord: reparatie magazijnstelling

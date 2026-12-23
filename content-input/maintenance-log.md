@@ -63,3 +63,12 @@
 - Meta description herschreven (stellingen, rekken, Nederland en België); Service-schema areaServed uitgebreid met België (werkgebied volgens src/lib/site.ts). Title en H1 ongewijzigd.
 - Afwijking van de backlognotitie: die vroeg te vermelden dat RackCheck zelf geen herstel verkoopt. /werkwijze/ en src/lib/content.ts zeggen dat een herstelvoorstel na de inspectie in een apart traject kan volgen. De tekst volgt de bestaande site: beoordeling los van herstelverkoop, herstelvoorstel pas daarna.
 - Geen nieuwe juridische claims. Arbobesluit 7.4a ter controle bekeken via Inview (geldend vanaf 2023-07-01).
+
+## 2026-12-23: magazijnstelling-afgekeurd
+- Reden: backlog PRIORITEIT 0 (weekanalyse 2026-12-11, update 2026-12-18). Zoekopdrachten over reparatie ("herstellen magazijnstelling" positie 14, "repareren magazijnstelling" 27 tot 31, "reparatie magazijnstelling" 50) landden op deze pagina zonder klik; de pagina gebruikte die woorden niet.
+- Nieuwe H2 "Magazijnstelling repareren of herstellen: wat mag?" met kort direct antwoord, tabel per herstelvorm (vervangen, liggerborging en vloeranker, ander merk, herstelstuk alleen met toestemming fabrikant, rechtbuigen, lassen) en link naar staander-rechtbuigen-lassen.
+- Nieuwe H3 "Wat zegt de wet over repareren?" (Arbobesluit 7.5: onderhoud en montage volgens fabrikant; 7.4a: keuring na uitzonderlijke gebeurtenissen). H2 "Wie mag een magazijnstelling repareren?" vervangt "Wie mag de stelling herstellen?"; geen diploma- of erkenningseis genoemd (wet noemt die niet). Onafhankelijke eindbeoordeling als praktijkadvies gemarkeerd.
+- Nieuwe H2 over vastleggen van schaderapport tot herkeuring (stappenlijst), CTA naar /inspectie-aanvragen/ en bronnensectie.
+- FAQ van 3 naar 5 vragen: "Wie mag een magazijnstelling repareren?" en "Mag ik onderdelen van een ander merk gebruiken bij herstel?". Openingsantwoord ingekort tot 56 woorden. Title, H1 en meta op repareren en herstellen; slug en hoofdafbeelding behouden; updated 2026-12-23.
+- Related uitgebreid met liggerborging-ontbreekt, losse-vloerankers-magazijnstelling en documenten-magazijnstellingen; inkomende links toegevoegd vanuit staander-rechtbuigen-lassen en verbogen-ligger.
+- Bronnen: Arbobesluit artikel 7.5 via Inview (geldend vanaf 1999-11-01) en Arboportaal, geraadpleegd 2026-12-23; artikel 7.4a niet opnieuw gelezen (Inview vroeg een extra toestemming), formulering gelijk gehouden aan bestaande artikelen. Geen toleranties of mm-grenzen toegevoegd.
