@@ -1,10 +1,10 @@
 {
   "publicationFrequency": "daily",
-  "lastSuccessfulRun": "2026-12-21",
+  "lastSuccessfulRun": "2026-12-23",
   "lastActionType": "maintenance",
   "newArticlesSinceMaintenance": 0,
   "totalNewArticles": 25,
-  "totalMaintenanceUpdates": 8,
+  "totalMaintenanceUpdates": 9,
   "lastPublishedUrl": "https://www.rackcheck.nl/kennisbank/stellingkeuring-belgie/",
-  "lastMaintenanceUrl": "https://www.rackcheck.nl/stellinginspectie/"
+  "lastMaintenanceUrl": "https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/"
 }
