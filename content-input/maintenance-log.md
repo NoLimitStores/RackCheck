@@ -72,3 +72,11 @@
 - FAQ van 3 naar 5 vragen: "Wie mag een magazijnstelling repareren?" en "Mag ik onderdelen van een ander merk gebruiken bij herstel?". Openingsantwoord ingekort tot 56 woorden. Title, H1 en meta op repareren en herstellen; slug en hoofdafbeelding behouden; updated 2026-12-23.
 - Related uitgebreid met liggerborging-ontbreekt, losse-vloerankers-magazijnstelling en documenten-magazijnstellingen; inkomende links toegevoegd vanuit staander-rechtbuigen-lassen en verbogen-ligger.
 - Bronnen: Arbobesluit artikel 7.5 via Inview (geldend vanaf 1999-11-01) en Arboportaal, geraadpleegd 2026-12-23; artikel 7.4a niet opnieuw gelezen (Inview vroeg een extra toestemming), formulering gelijk gehouden aan bestaande artikelen. Geen toleranties of mm-grenzen toegevoegd.
+
+## 2026-12-25: wie-mag-stellingen-inspecteren
+- Reden: backlog PRIORITEIT 0 (weekanalyse 2026-12-18). De pagina steeg van 46 naar 103 vertoningen per week (gemiddelde positie van 45 naar 24), zonder klikken; "magazijn inspecteur" positie 17, "magazijnkeuring" positie 11 (GSC 28 dagen t/m 2026-12-16).
+- Nieuwe eerste H2 "Wat doet een magazijninspecteur?" met kort direct antwoord en stappenlijst (vooraf, rondgang, direct melden, rapport, afsluiting), gemarkeerd als praktijkadvies.
+- Meta description noemt nu het antwoord zelf (een deskundige die u als werkgever zelf kiest, intern of extern); 143 tekens. Title en H1 ongewijzigd.
+- Halverwege, na het onderdeel over de eigen technische dienst, een link naar /stellinginspectie/ met ankertekst "stellingen laten keuren".
+- Openingsantwoord ingekort tot 54 woorden; het weggelaten punt over interne visuele controles staat al in de tabel "Wie mag welke controle doen?".
+- Bronnen: Arbobesluit artikel 7.4a via Inview (geldend vanaf 2023-07-01; lid 5 deskundige, lid 6 schriftelijk bewijs) en Ondernemersplein "Arbeidsmiddelen keuren en machineveiligheid" (werkgever kiest zelf een deskundig persoon of bedrijf), geraadpleegd 2026-12-25. Geen diploma- of certificaateis toegevoegd. Slug en hoofdafbeelding behouden; updated 2026-12-25.

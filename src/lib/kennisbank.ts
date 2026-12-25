@@ -261,12 +261,12 @@ export const artikelen: Artikel[] = [
     h1: "Wie mag magazijnstellingen inspecteren?",
     metaTitle: "Wie mag magazijnstellingen inspecteren of keuren?",
     metaDescription:
-      "Een stellingkeuring hoort bij een deskundige, maar wie is dat? Lees wat het Arbobesluit zegt, of uw technische dienst mag keuren en hoe u een inspecteur kiest.",
+      "Een deskundige die u als werkgever zelf kiest, intern of extern. Lees wat een magazijninspecteur doet, wat het Arbobesluit eist en hoe u kiest.",
     excerpt:
       "Wat de wet onder een deskundige verstaat, of uw eigen technische dienst mag keuren en waarom onafhankelijkheid telt.",
     answer:
-      "Magazijnstellingen mogen worden gekeurd door een deskundige persoon of instelling. Dat staat in artikel 7.4a van het Arbobesluit. U kiest als werkgever zelf wie dat is: een onafhankelijke keuringsinstantie, een onderhoudsdienst van een leverancier of uw eigen technische dienst, mits die over voldoende kennis, kunde en keuringsuitrusting beschikt. De wet noemt voor stellingen geen verplicht diploma, maar u moet zich wel van de deskundigheid overtuigen. Regelmatige visuele controles mag een geïnstrueerde eigen medewerker doen; die vervangen de keuring niet.",
-    updated: "2026-12-01",
+      "Magazijnstellingen mogen worden gekeurd door een deskundige persoon of instelling die u als werkgever zelf kiest: een onafhankelijke keuringsinstantie, de onderhoudsdienst van een leverancier of uw eigen technische dienst. Dat volgt uit artikel 7.4a van het Arbobesluit. De wet eist voor stellingen geen specifiek diploma, maar u moet zich wel van de deskundigheid overtuigen.",
+    updated: "2026-12-25",
     image: {
       src: "/images/praktijk/waterpas-staander-detail.jpg",
       alt: "Hand houdt een waterpas tegen een rode, geperforeerde staander van een magazijnstelling",
@@ -274,6 +274,16 @@ export const artikelen: Artikel[] = [
     },
     blocks: [
       { t: "p", text: "Rond deze vraag bestaan misverstanden. Sommigen denken dat er voor stellingen een wettelijk verplicht certificaat bestaat, anderen denken dat iedereen het mag doen. Beide kloppen niet. De wet laat de keuze bij u als werkgever, maar stelt wel een voorwaarde: degene die keurt, moet deskundig zijn." },
+      { t: "h2", text: "Wat doet een magazijninspecteur?" },
+      { t: "p", text: "Een magazijninspecteur beoordeelt of uw magazijnstellingen veilig kunnen blijven worden gebruikt. Hij of zij loopt de stellingen langs, zoekt schade aan staanders, liggers, schoren, verankering en borging, vergelijkt het gebruik met de belastinggegevens en legt elke bevinding met locatie en vervolgstap vast in een rapport." },
+      { t: "ol", items: [
+        "Vooraf: stellingtypen, tekeningen, belastinggegevens en het vorige rapport doornemen.",
+        "Rondgang: elke stellingrij visueel beoordelen, waar nodig met meetmiddelen zoals een waterpas.",
+        "Direct melden: acuut gevaar tijdens de rondgang meteen doorgeven, zodat u het betreffende deel kunt ontlasten.",
+        "Rapport: per bevinding de locatie, de ernst en de vervolgstap vastleggen.",
+        "Afsluiting: toelichten wat buiten de beoordeling viel, zoals niet bereikbare delen of sterkteberekeningen.",
+      ] },
+      { t: "note", text: "Deze werkwijze is praktijkadvies. De wet schrijft niet voor hoe een keuring van stellingen verloopt; wel dat een deskundige keurt en dat er schriftelijk bewijs is." },
       { t: "h2", text: "Wat de wet zegt over de keurder" },
       { t: "p", text: "Artikel 7.4a van het Arbobesluit bepaalt dat keuringen van arbeidsmiddelen worden uitgevoerd door een deskundige natuurlijke persoon, rechtspersoon of instelling. Arboportaal legt uit dat de werkgever zelf bepaalt door wie de keuring gebeurt, zolang aan die voorwaarde is voldaan. Als voorbeelden worden een onafhankelijke keuringsinstantie, een onderhoudsdienst van een leverancier en de technische dienst van het bedrijf zelf genoemd." },
       { t: "p", text: "Voor een beperkt aantal arbeidsmiddelen, zoals bepaalde hijskranen, liften en drukapparatuur, is een aangewezen instelling verplicht. Magazijnstellingen staan niet in die opsomming op Arboportaal. Voor stellingen geldt dus de algemene eis van deskundigheid." },
@@ -310,6 +320,7 @@ export const artikelen: Artikel[] = [
         "Wordt de keuring schriftelijk vastgelegd, zodat u het bewijs kunt tonen?",
       ] },
       { t: "p", text: "Schiet een van deze punten tekort, dan is een externe deskundige de veiligere keuze. U kunt beide ook combineren: de technische dienst of PRSES doet de interne controles en een externe inspecteur voert de periodieke keuring uit." },
+      { t: "p", text: "Kiest u een externe deskundige, dan kunt u bij RackCheck uw", link: { href: "/stellinginspectie/", label: "stellingen laten keuren" } },
       { t: "h2", text: "Is onafhankelijkheid verplicht?" },
       { t: "p", text: "Artikel 7.4a noemt deskundigheid als eis en schrijft voor stellingen geen onafhankelijke instelling voor. Sectorafspraken gaan soms verder. Zo gaat de module Magazijnstellingen van de Arbocatalogus Handel groeit uit van een jaarlijkse keuring door een aangewezen objectief persoon of instelling met aantoonbare kennis en kunde, uitgevoerd door een onafhankelijke interne of externe technicus. Controleer daarom of voor uw sector een arbocatalogus geldt en wat daarin staat." },
       { t: "p", text: "Ook zonder zo'n afspraak is onafhankelijkheid verstandig. Wie de inspectie combineert met de verkoop van nieuwe onderdelen, heeft een mogelijk belang bij afkeur. Wie zelf verantwoordelijk is voor de planning, heeft een mogelijk belang bij goedkeur. Bij RackCheck staat de inspectie los van eventueel herstel: dat volgt pas daarna, in een apart traject." },
@@ -328,6 +339,8 @@ export const artikelen: Artikel[] = [
       { t: "p", text: "Schriftelijk bewijs van de uitgevoerde keuringen hoort volgens artikel 7.4a op de arbeidsplaats aanwezig te zijn. Dat mag volgens Arboportaal digitaal of geprint. Bewaar daarnaast, als praktijkadvies, een korte onderbouwing van de deskundigheid: naam, opleiding, ervaring en datum van de keuring. Zo kunt u laten zien dat u zich van de kennis en kunde heeft overtuigd." },
       { t: "h2", text: "Bronnen bij dit artikel" },
       { t: "ul", items: [
+        "Arbobesluit artikel 7.4a, geldend vanaf 1 juli 2023 (lid 5: keuring door een deskundige; lid 6: schriftelijk bewijs), via Inview geraadpleegd op 25 december 2026.",
+        "Ondernemersplein (overheid): Arbeidsmiddelen keuren en machineveiligheid, geraadpleegd op 25 december 2026.",
         "Arboportaal (Ministerie van SZW): Keuring van arbeidsmiddelen, geraadpleegd op 1 december 2026.",
         "Staatsblad 1998, 589: invoering van artikel 7.4a Arbobesluit met nota van toelichting. De nummering van de leden is sindsdien gewijzigd.",
         "Arbocatalogus Handel groeit: module Magazijnstellingen (sectorafspraak, geen wet).",
