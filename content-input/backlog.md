@@ -121,7 +121,8 @@ de data laat nu geen nieuw onderwerp zien dat RackCheck nog niet heeft. Volgorde
   - Overlapcontrole: het overgeslagen item "Mag een beschadigde magazijnstelling worden gerepareerd?" blijft overgeslagen; dit is onderhoud van de bestaande pagina, geen heractivering.
   - Update 2026-12-18: de pagina had 91 vertoningen in de week van 10 t/m 16 december (week ervoor 28), gemiddelde positie 14,5. GSC 28 dagen t/m 2026-12-16: "magazijnkeuring" 28 vertoningen positie 15,6; "keuring stellingen verplicht" 14 positie 15,1; "repareren magazijnstelling" 5 positie 27. Urgentie van dit item neemt dus toe.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/wie-mag-stellingen-inspecteren/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/wie-mag-stellingen-inspecteren/
+  - Gepubliceerd: 2026-12-25 -> https://www.rackcheck.nl/kennisbank/wie-mag-stellingen-inspecteren/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: de pagina stijgt (103 vertoningen in de week van 10 t/m 16 december tegen 46 in de week ervoor, gemiddelde positie van 45 naar 24), maar krijgt geen klikken.
   - Concrete verbetering: (1) een H2 "Wat doet een magazijninspecteur?" met een kort, direct antwoord; (2) in de meta description het antwoord zelf noemen (een deskundige, door u als werkgever gekozen) in plaats van alleen de vraag; (3) halverwege de tekst een link naar /stellinginspectie/ met ankertekst "stellingen laten keuren". Geen diploma- of certificaateis toevoegen: de wet noemt die niet.
   - Primair zoekwoord: magazijn inspecteur
