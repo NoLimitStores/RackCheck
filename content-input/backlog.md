@@ -133,7 +133,8 @@ de data laat nu geen nieuw onderwerp zien dat RackCheck nog niet heeft. Volgorde
   - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "magazijn inspecteur" 12 vertoningen positie 17; "magazijnkeuring" 14 positie 11; "periodieke magazijn inspectie" 12 positie 12; "stelling keuren" 23 positie 24; "stellingen keuren" 12 positie 19; 0 klikken op deze termen.
   - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen wie-mag-stellingen-keuren krijgt de invalshoek "keurmeester" en "cursus" (VM-036).
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/bordes-entresolvloer/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/bordes-entresolvloer/
+  - Gepubliceerd: 2026-12-28 -> https://www.rackcheck.nl/inspecties/bordes-entresolvloer/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: zichtbaar op pagina 1, maar geen klikken. Titel en meta gebruiken "laten keuren", zoekers gebruiken "inspectie". De gemiddelde positie zakte van 4 (3 t/m 9 december) naar 17 (10 t/m 16 december).
   - Concrete verbetering: (1) title met "Bordes inspectie" vooraan; (2) FAQ met de letterlijke vraag "Wat houdt een periodieke inspectie van een entresolvloer in?", beantwoord met de bestaande inspectiepunten; (3) FAQ "Hoe vaak moet een entresolvloer worden gekeurd?", alleen met een antwoord dat uit Arbobesluit 7.4a volgt en zonder vaste termijn als wettelijke eis.
   - Primair zoekwoord: bordes inspectie
