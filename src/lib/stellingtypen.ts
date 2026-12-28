@@ -14,7 +14,7 @@ export type StellingType = {
   inspectiepunten: string[];
   risicos: string;
   rapportage: string;
-  faq: { q: string; a: string }[];
+  faq: { q: string; a: string; link?: { href: string; label: string } }[];
   /** Optionele extra praktijkfoto's, getoond in een "In de praktijk"-galerij. */
   praktijk?: { src: string; alt: string; caption?: string }[];
 };
@@ -196,9 +196,9 @@ export const stellingtypen: StellingType[] = [
     image: "/images/bordes-entresolvloer.jpg",
     imageAlt:
       "Bordes met legbordstellingen, een toegangstrap en leuningen in een magazijn",
-    metaTitle: "Bordes of entresolvloer laten keuren | Onafhankelijke keuring",
+    metaTitle: "Bordes inspectie en entresolvloer keuren",
     metaDescription:
-      "Laat uw magazijnbordes of entresolvloer professioneel inspecteren. RackCheck beoordeelt de constructie, vloer, trappen en beveiligingen.",
+      "Bordes inspectie door RackCheck: onafhankelijke beoordeling van constructie, vloer, trappen en leuningen van uw entresolvloer, met rapport per bevinding.",
     h1: "Inspectie van bordessen en entresolvloeren",
     intro:
       "Een bordes of entresolvloer is een tussenvloer die op een eigen kolommenstructuur rust en extra opslag- of werkruimte creëert in de hoogte. Omdat er niet alleen goederen op staan maar ook mensen op werken, gaat een inspectie hier zowel over de constructie als over de personenveiligheid.",
@@ -224,6 +224,8 @@ export const stellingtypen: StellingType[] = [
     rapportage:
       "In het rapport beschrijven we per bevinding de locatie, de oorzaak en de vervolgstap, met aparte aandacht voor de personenveiligheid zoals leuningen, trappen en de aangegeven vloerbelasting. Een visuele inspectie is iets anders dan een constructieve herberekening; als een berekening nodig is, geven we dat aan.",
     faq: [
+      { q: "Wat houdt een periodieke inspectie van een entresolvloer in?", a: "Een deskundige loopt de vloer, de ondersteuning en de toegang na en beoordeelt de kolommen, liggers en verbindingen van de draagconstructie, de verankering van de kolommen, de vloerdelen op beschadiging, bevestiging en zichtbare doorbuiging, de trappen, leuningen, hekwerken en kantplanken, de palletsluizen en hefopeningen, aanrijdschade aan de ondersteuning en of het huidige gebruik past bij de belastingaanduiding. U krijgt een rapport met per bevinding de locatie, de oorzaak en de vervolgstap.", link: { href: "/inspectie-aanvragen/", label: "Vraag een bordes inspectie aan" } },
+      { q: "Hoe vaak moet een entresolvloer worden gekeurd?", a: "De wet noemt geen vaste termijn. Artikel 7.4a van het Arbobesluit vraagt dat arbeidsmiddelen die door gebruik of andere invloeden kunnen verslechteren zo vaak worden gekeurd als nodig is om de goede staat te waarborgen, en opnieuw na uitzonderlijke gebeurtenissen zoals een ongeval, een wijziging of langdurig niet-gebruik. De keuring gebeurt door een deskundige en wordt schriftelijk vastgelegd. De termijn bepaalt u zelf op basis van gebruik en risico's. U kunt het bordes laten meelopen in dezelfde ronde als de periodieke stellinginspectie; dat is een praktische keuze, geen wettelijke eis.", link: { href: "/kennisbank/hoe-vaak-stellingen-keuren/", label: "Lees hoe vaak stellingen gekeurd moeten worden" } },
       { q: "Voert RackCheck een constructieve berekening van de vloer uit?", a: "Nee. Wij voeren een visuele, deskundige inspectie uit van de staat en het veilige gebruik. Is er een constructieve herberekening nodig, bijvoorbeeld bij twijfel over de draagkracht of bij zwaarder gebruik, dan geven we dat aan zodat een constructeur dat kan verzorgen." },
       { q: "Beoordelen jullie ook de stellingen op en onder het bordes?", a: "Ja, voor zover bereikbaar. Bordessen worden vaak gecombineerd met stellingen; die kunnen we in dezelfde inspectie meenemen." },
       { q: "Wat als de belastingaanduiding ontbreekt?", a: "Dan benoemen we dat in het rapport. De toegestane vloerbelasting hoort duidelijk zichtbaar te zijn, zodat gebruikers weten wat is toegestaan." },
