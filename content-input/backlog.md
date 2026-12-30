@@ -153,7 +153,8 @@ dat niet bij VeiligeMagazijnen hoort. De nieuwe items staan tussen de open items
 volgorde van verwachte impact op aanvragen. Signaal: 21 van de 43 kennisbankartikelen hebben in de
 query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (live sinds 2026-12-14).
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/draagarmstelling/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/draagarmstelling/
+  - Gepubliceerd: 2026-12-30 -> https://www.rackcheck.nl/inspecties/draagarmstelling/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: de dienstpagina staat op pagina 1 voor "inspectie draagarmstellingen", maar krijgt geen klik. De title begint met "Draagarmstelling inspecteren"; zoekers gebruiken "inspectie draagarmstellingen".
   - Concrete verbetering: (1) title met "Inspectie draagarmstellingen" vooraan, zonder de onafhankelijkheid uit de title te halen; (2) een meta description die zegt wat de inspectie oplevert (rapport met bevindingen per stelling) in plaats van alleen wat er wordt gecontroleerd; (3) een korte H2 "Inspectie van draagarmstellingen aanvragen" met de gegevens die een aanvraag nodig heeft (aantal stellingen, enkel- of dubbelzijdig, type langgoed) en een link naar /inspectie-aanvragen/. Geen belastingwaarden of armlengtes noemen.
   - Primair zoekwoord: inspectie draagarmstellingen
