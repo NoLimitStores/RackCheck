@@ -87,3 +87,11 @@
 - FAQ toegevoegd: "Wat houdt een periodieke inspectie van een entresolvloer in?" (beantwoord met de bestaande inspectiepunten, link naar /inspectie-aanvragen/) en "Hoe vaak moet een entresolvloer worden gekeurd?" (Arbobesluit 7.4a: geen vaste termijn, periodiek zo vaak als nodig en na uitzonderlijke gebeurtenissen, deskundige, schriftelijk vastgelegd; link naar hoe-vaak-stellingen-keuren). FAQ nu 5 vragen.
 - Type StellingType.faq uitgebreid met een optionele link (zelfde vorm als de FAQ-component al ondersteunt); geen nieuwe architectuur.
 - Bron: Arbobesluit artikel 7.4a; formulering gelijk gehouden aan de bestaande artikelen (is-stellingkeuring-verplicht, wat-wordt-gecontroleerd), die op 2026-12-18 en 2026-12-25 via Inview zijn gecontroleerd. wetten.overheid.nl was in deze run niet bereikbaar. Geen vaste termijn of normwaarde toegevoegd.
+
+## 2026-12-30: /inspecties/draagarmstelling/ (dienstpagina)
+- Reden: backlog PRIORITEIT 0 (weekanalyse 2026-12-25). "inspectie draagarmstellingen" 17 vertoningen op positie 6,6 zonder klik; de title begon met "Draagarmstelling inspecteren" (GSC 28 dagen t/m 2026-12-23).
+- Meta title nu "Inspectie draagarmstellingen, onafhankelijk" (met template 55 tekens); onafhankelijkheid blijft in de title. Meta description noemt wat de inspectie oplevert (rapport met per stelling de bevindingen aan armen, kolommen en verankering); 153 tekens. H1 en slug ongewijzigd.
+- Nieuwe H2 boven het formulier: "Inspectie van draagarmstellingen aanvragen" met de gegevens die een aanvraag nodig heeft (aantal stellingen en kolommen, enkel- of dubbelzijdig, binnen of buiten, type langgoed, beladingswijze, vorig rapport, bekende schade) en een link naar /inspectie-aanvragen/.
+- Type StellingType uitgebreid met een optioneel veld aanvraag (kop, inleiding, punten); de template valt zonder dit veld terug op de bestaande kop. Geen nieuwe componenten.
+- FAQ van 3 naar 5 vragen: "Hoe vaak moet een draagarmstelling worden geïnspecteerd?" (Arbobesluit 7.4a, geen vaste termijn; link hoe-vaak-stellingen-keuren) en "Wat levert een inspectie van draagarmstellingen op?" (link /duidelijk-inspectierapport/).
+- Geen belastingwaarden of armlengtes genoemd. Formulering 7.4a gelijk aan de bordes-pagina (2026-12-28) en de op 2026-12-18 en 2026-12-25 via Inview gecontroleerde artikelen.

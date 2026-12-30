@@ -159,9 +159,30 @@ export default async function Page({ params }: { params: Promise<{ type: string 
           <div>
             <SectionHeading
               eyebrow="Inspectie aanvragen"
-              title={`Plan een inspectie van uw ${t.naam.toLowerCase()}`}
-              intro="Laat uw gegevens achter, dan nemen we binnen één werkdag contact met u op."
+              title={t.aanvraag?.title ?? `Plan een inspectie van uw ${t.naam.toLowerCase()}`}
+              intro={t.aanvraag?.intro ?? "Laat uw gegevens achter, dan nemen we binnen één werkdag contact met u op."}
             />
+            {t.aanvraag && (
+              <div className="mt-6">
+                <p className="font-bold text-navy-950">Handig om bij de aanvraag te vermelden:</p>
+                <ul className="mt-3 space-y-2.5">
+                  {t.aanvraag.punten.map((p) => (
+                    <li key={p} className="flex gap-2.5 text-navy-800">
+                      <CheckIcon className="mt-1 h-4 w-4 shrink-0 text-brand-600" />
+                      <span>{p}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-4 text-navy-700">
+                  Laat uw gegevens achter in het formulier, dan nemen we binnen één werkdag contact met u op.
+                  Liever het uitgebreide formulier met foto&apos;s?{" "}
+                  <Link href="/inspectie-aanvragen/" className="font-bold text-brand-700 hover:text-brand-800">
+                    Vraag een inspectie aan
+                  </Link>
+                  .
+                </p>
+              </div>
+            )}
             <RelatedContent
               title="Andere stellingtypen"
               items={anderen.map((a) => ({

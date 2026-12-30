@@ -15,6 +15,8 @@ export type StellingType = {
   risicos: string;
   rapportage: string;
   faq: { q: string; a: string; link?: { href: string; label: string } }[];
+  /** Optioneel: typespecifieke kop, inleiding en aan te leveren gegevens bij het aanvraagformulier. */
+  aanvraag?: { title: string; intro: string; punten: string[] };
   /** Optionele extra praktijkfoto's, getoond in een "In de praktijk"-galerij. */
   praktijk?: { src: string; alt: string; caption?: string }[];
 };
@@ -108,9 +110,9 @@ export const stellingtypen: StellingType[] = [
     image: "/images/draagarmstelling.jpg",
     imageAlt:
       "Draagarmstelling met zwarte draagarmen voor de opslag van langgoed in een magazijn",
-    metaTitle: "Draagarmstelling inspecteren | Onafhankelijke keuring",
+    metaTitle: "Inspectie draagarmstellingen, onafhankelijk",
     metaDescription:
-      "Onafhankelijke inspectie van draagarmstellingen door RackCheck. Controle van draagarmen, kolommen, verankering en belasting voor de opslag van langgoed.",
+      "Inspectie draagarmstellingen door een onafhankelijke inspecteur. U krijgt een rapport met per stelling de bevindingen aan armen, kolommen en verankering.",
     h1: "Draagarmstelling inspecteren",
     intro:
       "Draagarmstellingen zijn gemaakt voor de opslag van langgoed zoals buizen, profielen, platen en houten balken. De uitkragende armen en de vaak forse belasting stellen eigen eisen aan de inspectie. RackCheck beoordeelt uw draagarmstellingen onafhankelijk.",
@@ -139,7 +141,22 @@ export const stellingtypen: StellingType[] = [
       { q: "Kan een verbogen draagarm nog gebruikt worden?", a: "Dat hangt af van de mate van verbuiging. Bij twijfel keuren we de arm af en adviseren we vervanging. Rechtbuigen raden we af, omdat dat het staal verzwakt." },
       { q: "Worden dubbelzijdige en enkelzijdige stellingen anders beoordeeld?", a: "De aandachtspunten zijn vergelijkbaar, maar bij enkelzijdige draagarmstellingen weegt de verankering nog zwaarder omdat de kantelkracht maar één kant op werkt." },
       { q: "Inspecteren jullie ook buiten opgestelde draagarmstellingen?", a: "Ja. Bij buitenopstelling kijken we extra naar corrosie en naar de staat van de fundering en verankering." },
+      { q: "Hoe vaak moet een draagarmstelling worden geïnspecteerd?", a: "De wet noemt geen vaste termijn. Artikel 7.4a van het Arbobesluit vraagt dat arbeidsmiddelen die door gebruik of andere invloeden kunnen verslechteren zo vaak worden gekeurd als nodig is om de goede staat te waarborgen, en opnieuw na uitzonderlijke gebeurtenissen zoals een ongeval of een wijziging. De keuring gebeurt door een deskundige en wordt schriftelijk vastgelegd. De termijn bepaalt u zelf op basis van gebruik en risico's.", link: { href: "/kennisbank/hoe-vaak-stellingen-keuren/", label: "Lees hoe vaak stellingen gekeurd moeten worden" } },
+      { q: "Wat levert een inspectie van draagarmstellingen op?", a: "Een rapport met per stelling, kolom of arm de bevinding, de oorzaak en de vervolgstap. Zo ziet u direct welke onderdelen u moet ontlasten, welke u moet laten herstellen en welke in orde zijn. Het rapport dient ook als schriftelijk bewijs van de keuring.", link: { href: "/duidelijk-inspectierapport/", label: "Bekijk hoe het rapport eruitziet" } },
     ],
+    aanvraag: {
+      title: "Inspectie van draagarmstellingen aanvragen",
+      intro:
+        "Met een paar gegevens kunnen we de inspectie direct goed inschatten en inplannen. Weet u iets niet precies? Een schatting of een foto is genoeg; de rest bespreken we telefonisch.",
+      punten: [
+        "Het aantal draagarmstellingen en het aantal kolommen per stelling",
+        "Enkelzijdig of dubbelzijdig, en binnen of buiten opgesteld",
+        "Het type langgoed, zoals buizen, profielen, platen of houten balken",
+        "Hoe de stellingen worden beladen, bijvoorbeeld met een zijlader of heftruck",
+        "De datum en het rapport van de vorige inspectie, als die er is",
+        "Bekende schade of wijzigingen sinds de vorige inspectie",
+      ],
+    },
   },
   {
     slug: "inrijstelling",
