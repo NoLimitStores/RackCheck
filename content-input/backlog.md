@@ -153,6 +153,14 @@ dat niet bij VeiligeMagazijnen hoort. De nieuwe items staan tussen de open items
 volgorde van verwachte impact op aanvragen. Signaal: 21 van de 43 kennisbankartikelen hebben in de
 query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (live sinds 2026-12-14).
 
+Weekanalyse 2027-01-01. Databron: Google Search Console via Windsor.ai, 4 t/m 30 december 2026
+(27 dagen; GSC-data t/m 30 december beschikbaar, de weekvergelijking is 24 t/m 30 december tegen
+17 t/m 23 december). Vier items toegevoegd, allemaal onderhoud van bestaande pagina's: de data toont
+ook deze week geen nieuw onderwerp zonder passende RackCheck-pagina dat niet bij VeiligeMagazijnen
+hoort. De nieuwe items staan tussen de open items op volgorde van verwachte impact op aanvragen;
+jaarlijkse-stellinginspectie is boven inrijstelling gezet. Signaal: stellingkeuring-belgie heeft nog
+steeds geen vertoning in de query-data (live sinds 2026-12-14); controleer de indexstatus in Search Console.
+
 - [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/draagarmstelling/
   - Gepubliceerd: 2026-12-30 -> https://www.rackcheck.nl/inspecties/draagarmstelling/ (live na merge; onderhoud van bestaande pagina)
   - Probleem: de dienstpagina staat op pagina 1 voor "inspectie draagarmstellingen", maar krijgt geen klik. De title begint met "Draagarmstelling inspecteren"; zoekers gebruiken "inspectie draagarmstellingen".
@@ -177,6 +185,18 @@ query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (l
   - Overlapcontrole: geen nieuw artikel; stellingkeuring-belgie behandelt de regels, deze pagina de dienst in de regio. VeiligeMagazijnen heeft geen regiopagina Antwerpen in de GSC-data.
   - Update 2026-12-25: GSC 28 dagen t/m 2026-12-23, deze pagina: "magazijnstellingen haven antwerpen" 43 vertoningen positie 9,9; "magazijnstellingen antwerpen" 26 positie 8,1; "stellingen keuren turnhout" 16 positie 14,9; "keuring stellingen" 15 positie 9,8; 263 vertoningen in totaal, 0 klikken. /regio/gent/ laat hetzelfde patroon zien ("magazijnstellingen gent" 19 vertoningen positie 9,3, 0 klikken): neem bij uitvoering dezelfde aanpak voor de H2 op /regio/gent/ mee als dat binnen dezelfde regiodata (src/lib/regios.ts) past.
 
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/magazijnstelling-afgekeurd/ en https://www.rackcheck.nl/stellinginspectie/
+  - Toegevoegd 2027-01-01 (weekanalyse).
+  - Probleem: zoekers naar "magazijnkeuring" komen uit op het artikel over een afgekeurde stelling (positie 18, de laatste week positie 10), terwijl zij een keuring willen regelen. /stellinginspectie/ verschijnt voor deze zoekterm niet in de query-data. De bezoeker landt dus op een pagina zonder directe route naar een aanvraag.
+  - Concrete verbetering: (1) in magazijnstelling-afgekeurd, direct na de inleiding, een kort blok "Nog geen keuring gehad? Zo regelt u een magazijnkeuring" met links naar /stellinginspectie/ (ankertekst "magazijnkeuring") en /inspectie-aanvragen/; title en H1 van het artikel niet wijzigen, want de herstelintentie presteert; (2) op /stellinginspectie/ het woord "magazijnkeuring" opnemen in de meta description en in de eerste zin onder de H2 "Magazijnstellingen of rekken laten inspecteren"; (3) geen nieuwe claims over keuringsplicht, alleen de bestaande formulering rond Arbobesluit 7.4a gebruiken.
+  - Primair zoekwoord: magazijnkeuring
+  - Secundaire zoekwoorden: keuring rekken, magazijnstelling inspectie
+  - Zoekintentie: commercieel; een keuring van het magazijn regelen
+  - Eigen invalshoek: onafhankelijke beoordeling van de stellingen, los van herstel of verkoop
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen, 4 t/m 30 december 2026: "magazijnkeuring" 105 vertoningen in totaal, waarvan 58 op magazijnstelling-afgekeurd (positie 17,9; 24 t/m 30 december 11 vertoningen op positie 9,9) en 18 op wie-mag-stellingen-inspecteren (positie 12,6); "keuring rekken" 18 vertoningen op positie 5,9 op magazijnstelling-afgekeurd; "magazijnstelling inspectie" 17 vertoningen op positie 13 op /stellinginspectie/; 0 klikken.
+  - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen staat voor "magazijnkeuring" gemiddeld op positie 66 (75 vertoningen, zelfde periode); VM-029 daar richt zich op "magazijn keuren" en "magazijn keuring" (twee woorden), die buiten dit item blijven. Het overgeslagen item "Mag een beschadigde magazijnstelling worden gerepareerd?" blijft overgeslagen.
+
 - [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/tweedehands-hovuma-stellingen/
   - Probleem: de pagina staat voor Hovuma-zoektermen op pagina 2 zonder klik. Een deel van de zoekers wil een gebruikte Hovuma-stelling kopen; de pagina moet direct duidelijk maken dat RackCheck die stelling vóór gebruik beoordeelt. /inspectie-hovuma-stellingen/ rankt voor dezelfde term "hovuma stelling" op positie 29: twee eigen pagina's voor één zoekterm.
   - Concrete verbetering: (1) een H2 "Gebruikte Hovuma-palletstelling gekocht? Laat hem keuren vóór gebruik" met in de eerste zin de woorden "Hovuma palletstelling gebruikt"; (2) een FAQ "Kunt u Hovuma-liggers combineren met andere onderdelen?", alleen beantwoord met het uitgangspunt dat de fabrikantopgave bepaalt wat mag en dat de inspecteur dat beoordeelt, zonder compatibiliteitsclaims; (3) bovenaan een korte verwijzing naar /inspectie-hovuma-stellingen/ voor de periodieke inspectie van een stelling die al in gebruik is, zodat elke pagina een eigen intentie houdt (tweedehands vs. periodiek). Geen prijzen, voorraad of verkoopadvies.
@@ -186,7 +206,44 @@ query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (l
   - Eigen invalshoek: onafhankelijke beoordeling van een tweedehands merkstelling, los van de verkoper
   - Gewenste CTA: inspectie aanvragen
   - Databron: GSC 28 dagen t/m 2026-12-23, deze pagina: "hovuma palletstelling gebruikt" 71 vertoningen positie 23,2; "hovuma stelling" 60 positie 17,9; "hovuma stellingen" 58 positie 18,2; "palletstelling hovuma" 45 positie 43,5; "hovuma liggers" 16 positie 25,8; 251 vertoningen in totaal, 0 klikken. /inspectie-hovuma-stellingen/: "hovuma stelling" 5 vertoningen positie 29,4, "hovuma stellingen" 4 positie 25,5.
+  - Update 2027-01-01: GSC 27 dagen t/m 2026-12-30, deze pagina: "hovuma palletstelling gebruikt" 64 vertoningen positie 22,5; "hovuma stelling" 61 positie 18; "hovuma stellingen" 57 positie 19,2; 240 vertoningen in totaal, 0 klikken.
   - Overlapcontrole: geen nieuw artikel. Kennisbank gebruikte-magazijnstellingen-keuren behandelt tweedehands stellingen in het algemeen; deze pagina blijft merkspecifiek. VeiligeMagazijnen heeft geen Hovuma-content (gecontroleerd in src).
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/hoe-vaak-stellingen-keuren/
+  - Toegevoegd 2027-01-01 (weekanalyse).
+  - Probleem: de letterlijke vraag "moeten palletstellingen jaarlijks worden gekeurd" landt verdeeld over drie artikelen (positie 17 tot 30), en de Belgische term "periodieke keuring magazijnrekken" staat op deze pagina op positie 41 (de laatste week 11). Geen van de pagina's gebruikt de formulering van de zoekers.
+  - Concrete verbetering: (1) een FAQ met de letterlijke vraag "Moeten palletstellingen jaarlijks worden gekeurd?", beantwoord met de formulering en bron die het artikel nu al gebruikt (Arbobesluit 7.4a en de bestaande toelichting), zonder nieuwe termijn als wettelijke eis; (2) in de H2 over het keuringsritme of de eerste alinea eronder de term "periodieke keuring van magazijnrekken" met een link naar /kennisbank/stellingkeuring-belgie/ voor Belgische lezers; (3) in is-stellingkeuring-verplicht bij de bestaande FAQ "Moet de keuring per se jaarlijks?" doorlinken naar deze pagina met ankertekst "moeten palletstellingen jaarlijks worden gekeurd", zodat één pagina de frequentievraag houdt.
+  - Primair zoekwoord: moeten palletstellingen jaarlijks worden gekeurd
+  - Secundaire zoekwoorden: periodieke keuring magazijnrekken, stellingen jaarlijks keuren
+  - Zoekintentie: informatief / compliance, vlak voor een aanvraag
+  - Eigen invalshoek: het keuringsritme bepalen op basis van gebruik, niet alleen de kalender
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen, 4 t/m 30 december 2026: "moeten palletstellingen jaarlijks worden gekeurd" 17 vertoningen (hoe-vaak-stellingen-keuren 6 op positie 16,8; is-stellingkeuring-verplicht 5 op positie 19,4; welke-stellingen-keuren 3 op positie 29,7); "periodieke keuring magazijnrekken" 80 vertoningen in totaal, waarvan 20 op deze pagina op positie 41,2 (24 t/m 30 december 6 vertoningen op positie 11,3); 0 klikken.
+  - Overlapcontrole: geen nieuw artikel; afbakening van 2026-12-18 (is-stellingkeuring-verplicht houdt de verplichting, hoe-vaak-stellingen-keuren de frequentie) blijft staan. VeiligeMagazijnen hoe-vaak-stellingen-keuren staat gemiddeld op positie 90 (413 vertoningen, zelfde periode).
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/jaarlijkse-stellinginspectie/
+  - Probleem: de pagina staat op pagina 2 voor "jaarlijkse inspectie", maar title en H1 stellen een vraag ("Is uw jaarlijkse stellinginspectie nog geldig?") zonder de dienst te noemen.
+  - Concrete verbetering: (1) een H2 "Jaarlijkse inspectie van magazijnstellingen inplannen" met wat de lezer moet regelen (datum vorige inspectie, rapport, wijzigingen sinds die inspectie) en een link naar /inspectie-aanvragen/; (2) de meta description laten beginnen met "Jaarlijkse inspectie van uw stellingen"; (3) voor de vraag of jaarlijks verplicht is doorlinken naar /kennisbank/hoe-vaak-stellingen-keuren/ met die ankertekst, zonder hier een eigen termijn als wettelijke eis te noemen. De H1 alleen wijzigen als de pijnpuntopzet (src/lib/pijnpunten.ts) dat toelaat.
+  - Primair zoekwoord: jaarlijkse inspectie stellingen
+  - Secundaire zoekwoorden: jaarlijkse inspectie, interne controle inspectie
+  - Zoekintentie: commercieel; de periodieke inspectie opnieuw inplannen
+  - Eigen invalshoek: herinnering en planning voor bestaande stellinggebruikers
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 28 dagen t/m 2026-12-23, deze pagina: "jaarlijkse inspectie" 29 vertoningen positie 20,4; "interne controle inspectie" 4 positie 9,2; "periodieke magazijninspectie" 19 positie 92; 68 vertoningen in totaal, 0 klikken.
+  - Overlapcontrole: geen nieuw artikel. hoe-vaak-stellingen-keuren houdt de frequentievraag; stellingkeuring-verlopen houdt de situatie na een verlopen keuring. "Periodieke magazijninspectie" blijft bij VeiligeMagazijnen (afbakening 2026-12-11).
+  - Prioriteit aangepast 2027-01-01: boven inrijstelling gezet. Reden: commerciële zoekterm op pagina 2 (GSC 27 dagen t/m 2026-12-30: "jaarlijkse inspectie" 29 vertoningen positie 19,9; 24 t/m 30 december positie 18,3), terwijl inrijstelling op positie 46 staat en deels koopintentie heeft.
+
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/palletstelling/
+  - Toegevoegd 2027-01-01 (weekanalyse).
+  - Probleem: de dienstpagina voor het meest gebruikte stellingtype staat voor de eigen zoektermen op positie 45 tot 95. Title en H1 gebruiken "Palletstelling inspecteren"; zoekers gebruiken "inspectie palletstellingen" en, in België, "keuring palletrekken".
+  - Concrete verbetering: (1) in src/lib/stellingtypen.ts metaTitle en h1 met "Inspectie palletstellingen" vooraan, met behoud van "onafhankelijk"; (2) een korte alinea of H2 "Keuring van palletrekken in België" met link naar /kennisbank/stellingkeuring-belgie/; (3) een H2 "Inspectie van palletstellingen aanvragen" met de gegevens die een aanvraag nodig heeft en een link naar /inspectie-aanvragen/, zoals bij draagarmstelling (2026-12-30); (4) op /stellinginspectie/ de link naar deze pagina de ankertekst "inspectie palletstellingen" geven. Geen belastingwaarden of toleranties toevoegen.
+  - Primair zoekwoord: inspectie palletstellingen
+  - Secundaire zoekwoorden: keuring palletrekken, pallet racking inspection, palletstelling keuren
+  - Zoekintentie: commercieel; een inspectie van palletstellingen regelen
+  - Eigen invalshoek: aanrijdschade aan staanders en het risico op progressieve instorting, onafhankelijk beoordeeld
+  - Gewenste CTA: inspectie aanvragen
+  - Databron: GSC 27 dagen, 4 t/m 30 december 2026: deze pagina 85 vertoningen, 1 klik, gemiddelde positie 64,5; "keuring palletrekken" 37 vertoningen positie 45,3; "inspectie palletstellingen" 25 positie 95,3 (124 vertoningen in totaal over alle pagina's, beste positie 56,7 op /stellinginspectie/); "pallet racking inspection" 16 positie 62,4.
+  - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen staat voor "inspectie palletstellingen" gemiddeld op positie 80 (82 vertoningen) en heeft geen dienstpagina per stellingtype. De Engelse pagina's blijven onder het item voor /en/.
 
 - [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/inspecties/inrijstelling/
   - Probleem: veel vertoningen maar een lage positie. De zoekterm is algemeen, terwijl de pagina alleen over keuren lijkt te gaan. Laagste prioriteit van deze ronde, omdat een deel van de zoekers wil kopen.
@@ -199,17 +256,19 @@ query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (l
   - Databron: GSC 28 dagen t/m 2026-12-16, deze pagina: "inrijstelling" 212 vertoningen positie 42; "inrijstellingen" 113 positie 62; 0 klikken.
   - Overlapcontrole: het overgeslagen item "Inrijstellingen (drive-in) inspecteren" blijft overgeslagen. Geen eigen pagina over dit type op VeiligeMagazijnen.
   - Update 2026-12-25: GSC 28 dagen t/m 2026-12-23, deze pagina: "inrijstelling" 157 vertoningen positie 43,6; "inrijstellingen" 76 positie 65,6; 254 vertoningen in totaal, 0 klikken.
+  - Prioriteit aangepast 2027-01-01: onder jaarlijkse-stellinginspectie en inspecties/palletstelling gezet. Reden: positie 46 en deels koopintentie. GSC 27 dagen t/m 2026-12-30, deze pagina: "inrijstelling" 108 vertoningen positie 46,1; "inrijstellingen" 51 positie 66,5; 0 klikken.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/jaarlijkse-stellinginspectie/
-  - Probleem: de pagina staat op pagina 2 voor "jaarlijkse inspectie", maar title en H1 stellen een vraag ("Is uw jaarlijkse stellinginspectie nog geldig?") zonder de dienst te noemen.
-  - Concrete verbetering: (1) een H2 "Jaarlijkse inspectie van magazijnstellingen inplannen" met wat de lezer moet regelen (datum vorige inspectie, rapport, wijzigingen sinds die inspectie) en een link naar /inspectie-aanvragen/; (2) de meta description laten beginnen met "Jaarlijkse inspectie van uw stellingen"; (3) voor de vraag of jaarlijks verplicht is doorlinken naar /kennisbank/hoe-vaak-stellingen-keuren/ met die ankertekst, zonder hier een eigen termijn als wettelijke eis te noemen. De H1 alleen wijzigen als de pijnpuntopzet (src/lib/pijnpunten.ts) dat toelaat.
-  - Primair zoekwoord: jaarlijkse inspectie stellingen
-  - Secundaire zoekwoorden: jaarlijkse inspectie, interne controle inspectie
-  - Zoekintentie: commercieel; de periodieke inspectie opnieuw inplannen
-  - Eigen invalshoek: herinnering en planning voor bestaande stellinggebruikers
+- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/kennisbank/draagkrachtberekening-stelling-aanpassen/
+  - Toegevoegd 2027-01-01 (weekanalyse).
+  - Probleem: de pagina staat op pagina 3 voor "draagvermogen palletstelling", maar beantwoordt die vraag alleen indirect (via aanpassingen).
+  - Concrete verbetering: (1) een H2 "Wat is het draagvermogen van een palletstelling?" met een kort antwoord: het draagvermogen volgt uit de fabrikantopgave per ligger en per sectie en staat op het belastingbord; (2) een link naar /kennisbank/belastingbord/ met ankertekst "draagvermogen aflezen op het belastingbord"; (3) geen kilo's, tabellen of rekenvoorbeelden zonder fabrikantbron.
+  - Primair zoekwoord: draagvermogen palletstelling
+  - Secundaire zoekwoorden: draagkracht palletstelling, draagvermogen ligger
+  - Zoekintentie: informatief
+  - Eigen invalshoek: waarom een aanpassing het draagvermogen verandert en wie dat bepaalt
   - Gewenste CTA: inspectie aanvragen
-  - Databron: GSC 28 dagen t/m 2026-12-23, deze pagina: "jaarlijkse inspectie" 29 vertoningen positie 20,4; "interne controle inspectie" 4 positie 9,2; "periodieke magazijninspectie" 19 positie 92; 68 vertoningen in totaal, 0 klikken.
-  - Overlapcontrole: geen nieuw artikel. hoe-vaak-stellingen-keuren houdt de frequentievraag; stellingkeuring-verlopen houdt de situatie na een verlopen keuring. "Periodieke magazijninspectie" blijft bij VeiligeMagazijnen (afbakening 2026-12-11).
+  - Databron: GSC 27 dagen, 4 t/m 30 december 2026: "draagvermogen palletstelling" 12 vertoningen positie 22,5 op deze pagina; 0 klikken. Laagste prioriteit van de nieuwe items: klein volume en ver van een aanvraag.
+  - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen draagvermogen-legbordstelling gaat over legbordstellingen; deze pagina blijft over palletstellingen en aanpassingen.
 
 - [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/en/
   - Probleem: Engelstalige zoekers gebruiken "shelving inspection", de Engelse pagina's gebruiken alleen "racking inspection". De homepage staat op positie 30, de aanvraagpagina op positie 77 tot 90. Laagste prioriteit van deze ronde.
