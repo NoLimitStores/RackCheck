@@ -16,6 +16,14 @@ export type Regio = {
   /** Optionele meta-overrides; zonder deze wordt een standaardpatroon gebruikt. */
   metaTitle?: string;
   metaDescription?: string;
+  /** Optioneel lokaal blok onder "Logistiek in de regio": kop, alinea's en interne links. */
+  lokaal?: {
+    kop: string;
+    tekst: string[];
+    links?: { href: string; label: string }[];
+  };
+  /** Optionele regiospecifieke veelgestelde vragen (met FAQPage-schema). */
+  faq?: { q: string; a: string; link?: { href: string; label: string } }[];
 };
 
 export const regios: Regio[] = [
@@ -132,14 +140,43 @@ export const regios: Regio[] = [
     stad: "Antwerpen",
     provincie: "Provincie Antwerpen",
     land: "België",
-    metaTitle: "Stellinginspectie Antwerpen | Magazijnstellingen keuren",
+    metaTitle: "Magazijnstellingen keuren Antwerpen en haven",
     metaDescription:
-      "Onafhankelijke stellinginspectie in Antwerpen en de havenregio. RackCheck keurt uw magazijnstellingen en rekken met een helder rapport en duidelijke prioriteiten.",
+      "Magazijnstellingen laten keuren in Antwerpen, de haven en Turnhout. Onafhankelijke inspectie van uw stellingen en rekken, met rapport en prioriteiten.",
     context:
       "Antwerpen draait om een van de grootste zeehavens van Europa. In het uitgestrekte haven- en industriegebied ten noorden van de stad en op bedrijventerreinen rond de ring bevinden zich talloze distributiecentra, chemie- en overslagbedrijven. De internationale goederenstromen zorgen voor grootschalige opslag met een hoge omloopsnelheid.",
     relevantie:
       "Het intensieve heftruck- en reachtruckverkeer in havengebonden magazijnen betekent een bovengemiddeld risico op aanrijdschade aan staanders en liggers. In de vaak hoge palletstellingen en magazijnrekken van deze distributiecentra kan zulke schade snel doorwerken op de stabiliteit van een hele rij.",
     omgeving: ["Wommelgem", "Wijnegem", "Kontich", "Mechelen", "Sint-Niklaas", "Turnhout"],
+    lokaal: {
+      kop: "Magazijnstellingen laten keuren in de haven van Antwerpen, Turnhout en omgeving",
+      tekst: [
+        "RackCheck keurt magazijnstellingen en rekken die al in gebruik zijn of net zijn geplaatst: in distributiecentra en opslagbedrijven in het Antwerpse havengebied, op de bedrijventerreinen rond de ring en verder richting de Kempen tot Turnhout. Het gaat om een keuring van uw bestaande stellingen, niet om de verkoop of levering van nieuwe.",
+        "Voor Belgische vestigingen gelden de regels voor arbeidsmiddelen uit de Codex over het welzijn op het werk, niet het Nederlandse Arbobesluit. Wat de Codex vraagt voor de controle van magazijnrekken en wie die mag uitvoeren, leest u in het artikel over stellingkeuring in België.",
+      ],
+      links: [
+        { href: "/kennisbank/stellingkeuring-belgie/", label: "Stellingkeuring in België: wat zegt de Codex?" },
+        { href: "/stellinginspectie/", label: "Zo werkt een stellinginspectie" },
+        { href: "/inspectie-aanvragen/", label: "Inspectie aanvragen" },
+      ],
+    },
+    faq: [
+      {
+        q: "Komt RackCheck ook in Turnhout?",
+        a: "Ja. Turnhout valt binnen het werkgebied rond Antwerpen, net als onder meer Wommelgem, Kontich, Mechelen en Sint-Niklaas. Heeft u meerdere vestigingen in de provincie Antwerpen, dan kunnen die in één planning worden gecombineerd.",
+        link: { href: "/inspectie-aanvragen/", label: "Inspectie aanvragen" },
+      },
+      {
+        q: "Welke regels gelden in België voor het keuren van magazijnrekken?",
+        a: "Een magazijnrek valt onder de regels voor arbeidsmiddelen in boek IV, titel 2 van de Codex over het welzijn op het werk. Artikel IV.2-14 vraagt een eerste controle na installatie, periodieke controles en bijzondere controles na ombouw of een ongeval, door een interne of externe deskundige en schriftelijk vastgelegd. Een vaste frequentie noemt de Codex niet.",
+        link: { href: "/kennisbank/stellingkeuring-belgie/", label: "Lees meer over stellingkeuring in België" },
+      },
+      {
+        q: "Ik zoek magazijnstellingen in Antwerpen om te kopen. Kan RackCheck helpen?",
+        a: "Deze pagina gaat over het keuren van stellingen. Heeft u nieuwe of gebruikte magazijnstellingen gekocht, laat ze dan vóór ingebruikname beoordelen: bij gebruikte stellingen is vaak onbekend welke schade of aanpassingen ze eerder hebben gehad.",
+        link: { href: "/kennisbank/gebruikte-magazijnstellingen-keuren/", label: "Gebruikte magazijnstellingen keuren" },
+      },
+    ],
   },
   {
     slug: "gent",
@@ -154,6 +191,17 @@ export const regios: Regio[] = [
     relevantie:
       "Waar havenlogistiek, productie en opslag samenkomen, staan verschillende stellingtypen door elkaar: palletstellingen naast draagarmstellingen voor langgoed en profielen. Een inspecteur die meerdere systemen beoordeelt, brengt de veiligheid van het geheel in één keer in beeld.",
     omgeving: ["Evergem", "Zelzate", "Lokeren", "Aalst", "Deinze", "Sint-Niklaas"],
+    lokaal: {
+      kop: "Magazijnstellingen laten keuren in Gent en de regio North Sea Port",
+      tekst: [
+        "RackCheck keurt magazijnstellingen en rekken die al in gebruik zijn of net zijn geplaatst: bij opslag, overslag en productie in de Gentse havenzone langs het kanaal Gent-Terneuzen en in de omliggende gemeenten. Het gaat om een keuring van uw bestaande stellingen, niet om de verkoop of levering van nieuwe.",
+        "Voor Belgische vestigingen gelden de regels voor arbeidsmiddelen uit de Codex over het welzijn op het werk, niet het Nederlandse Arbobesluit. Wat de Codex vraagt voor de controle van magazijnrekken, leest u in het artikel over stellingkeuring in België.",
+      ],
+      links: [
+        { href: "/kennisbank/stellingkeuring-belgie/", label: "Stellingkeuring in België: wat zegt de Codex?" },
+        { href: "/inspectie-aanvragen/", label: "Inspectie aanvragen" },
+      ],
+    },
   },
   {
     slug: "genk",
