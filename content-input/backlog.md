@@ -165,7 +165,8 @@ query-data van deze 28 dagen geen vertoning, waaronder stellingkeuring-belgie (l
   - Databron: GSC 28 dagen t/m 2026-12-23, deze pagina: "inspectie draagarmstellingen" 17 vertoningen positie 6,6; "inspectie stalen draagconstructies" 2 positie 14; 0 klikken. Dezelfde zoekterm geeft 8 vertoningen op positie 22 op /stellinginspectie/.
   - Overlapcontrole: geen nieuw artikel. VeiligeMagazijnen draagarmstelling-inspecteren staat voor dezelfde zoekterm op positie 2 (8 vertoningen) als informatief artikel; deze pagina blijft de dienst. Niet de informatieve invalshoek van dat artikel overnemen.
 
-- [ ] Bestaande pagina verbeteren: https://www.rackcheck.nl/regio/antwerpen/
+- [x] Bestaande pagina verbeteren: https://www.rackcheck.nl/regio/antwerpen/
+  - Gepubliceerd: 2027-01-01 -> https://www.rackcheck.nl/regio/antwerpen/ (live na merge; onderhoud van bestaande pagina, inclusief dezelfde H2-aanpak op https://www.rackcheck.nl/regio/gent/)
   - Probleem: de regiopagina staat rond pagina 1 voor Antwerpse zoekopdrachten, zonder klikken. Een deel daarvan zoekt stellingen om te kopen; titel en inleiding moeten dus direct duidelijk maken dat het om keuring gaat.
   - Concrete verbetering: (1) een H2 "Magazijnstellingen laten keuren in de haven van Antwerpen, Turnhout en omgeving"; (2) een link naar /kennisbank/stellingkeuring-belgie/; (3) een FAQ "Komt RackCheck ook in Turnhout?" (Turnhout staat al in de lijst met omliggende plaatsen). Geen reistijden, klanten of lokale vestiging verzinnen.
   - Primair zoekwoord: magazijnstellingen keuren Antwerpen

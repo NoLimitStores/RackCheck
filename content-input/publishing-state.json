@@ -1,10 +1,10 @@
 {
   "publicationFrequency": "daily",
-  "lastSuccessfulRun": "2026-12-30",
+  "lastSuccessfulRun": "2027-01-01",
   "lastActionType": "maintenance",
   "newArticlesSinceMaintenance": 0,
   "totalNewArticles": 25,
-  "totalMaintenanceUpdates": 12,
+  "totalMaintenanceUpdates": 13,
   "lastPublishedUrl": "https://www.rackcheck.nl/kennisbank/stellingkeuring-belgie/",
-  "lastMaintenanceUrl": "https://www.rackcheck.nl/inspecties/draagarmstelling/"
+  "lastMaintenanceUrl": "https://www.rackcheck.nl/regio/antwerpen/"
 }

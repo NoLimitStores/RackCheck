@@ -10,6 +10,7 @@ import AnswerBox from "@/components/AnswerBox";
 import LeadForm from "@/components/LeadForm";
 import { stellingtypen } from "@/lib/stellingtypen";
 import CTASection from "@/components/CTASection";
+import FAQ from "@/components/FAQ";
 import JsonLd from "@/components/JsonLd";
 import { CheckIcon, ArrowRightIcon } from "@/components/Icons";
 
@@ -106,6 +107,32 @@ export default async function Page({ params }: { params: Promise<{ plaats: strin
             <p className="mt-2 text-navy-700">{regio.context}</p>
             <p className="mt-3 text-navy-700">{regio.relevantie}</p>
 
+            {regio.lokaal && (
+              <>
+                <h2 className="mt-8 text-xl font-bold text-navy-950">{regio.lokaal.kop}</h2>
+                {regio.lokaal.tekst.map((alinea) => (
+                  <p key={alinea.slice(0, 40)} className="mt-2 text-navy-700">
+                    {alinea}
+                  </p>
+                ))}
+                {regio.lokaal.links && (
+                  <ul className="mt-3 space-y-2">
+                    {regio.lokaal.links.map((l) => (
+                      <li key={l.href}>
+                        <Link
+                          href={l.href}
+                          className="inline-flex items-center gap-2 font-semibold text-brand-700 hover:text-brand-800"
+                        >
+                          <ArrowRightIcon className="h-4 w-4" />
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            )}
+
             <h2 className="mt-8 text-xl font-bold text-navy-950">Bereikbaarheid en planning</h2>
             <p className="mt-2 text-navy-700">
               We plannen de inspectie op een moment dat past bij uw operatie. Heeft u
@@ -156,6 +183,14 @@ export default async function Page({ params }: { params: Promise<{ plaats: strin
           </aside>
         </div>
       </Section>
+
+      {regio.faq && regio.faq.length > 0 && (
+        <Section>
+          <div className="mx-auto max-w-3xl">
+            <FAQ items={regio.faq} />
+          </div>
+        </Section>
+      )}
 
       <CTASection title={`Stellinginspectie nodig in ${regio.stad}?`} />
     </>

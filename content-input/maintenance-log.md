@@ -95,3 +95,12 @@
 - Type StellingType uitgebreid met een optioneel veld aanvraag (kop, inleiding, punten); de template valt zonder dit veld terug op de bestaande kop. Geen nieuwe componenten.
 - FAQ van 3 naar 5 vragen: "Hoe vaak moet een draagarmstelling worden geïnspecteerd?" (Arbobesluit 7.4a, geen vaste termijn; link hoe-vaak-stellingen-keuren) en "Wat levert een inspectie van draagarmstellingen op?" (link /duidelijk-inspectierapport/).
 - Geen belastingwaarden of armlengtes genoemd. Formulering 7.4a gelijk aan de bordes-pagina (2026-12-28) en de op 2026-12-18 en 2026-12-25 via Inview gecontroleerde artikelen.
+
+## 2027-01-01: /regio/antwerpen/ en /regio/gent/ (regiopagina's)
+- Reden: backlog PRIORITEIT 0 (weekanalyse 2026-12-18, update 2026-12-25). "magazijnstellingen haven antwerpen" 43 vertoningen positie 9,9, "magazijnstellingen antwerpen" 26 positie 8,1, "stellingen keuren turnhout" 16 positie 14,9; 263 vertoningen, 0 klikken (GSC 28 dagen t/m 2026-12-23). Een deel van de zoekers zoekt stellingen om te kopen.
+- Meta title Antwerpen nu "Magazijnstellingen keuren Antwerpen en haven" (met template 56 tekens); was "Stellinginspectie Antwerpen | Magazijnstellingen keuren". Meta description begint met "Magazijnstellingen laten keuren in Antwerpen, de haven en Turnhout" (150 tekens). H1 (template) ongewijzigd.
+- Nieuwe H2 "Magazijnstellingen laten keuren in de haven van Antwerpen, Turnhout en omgeving": maakt direct duidelijk dat het om keuring gaat, niet om verkoop; verwijst voor de Belgische regels naar /kennisbank/stellingkeuring-belgie/, plus links naar /stellinginspectie/ en /inspectie-aanvragen/.
+- FAQ toegevoegd (3 vragen, FAQPage-schema): "Komt RackCheck ook in Turnhout?" (Turnhout stond al in de omgevingslijst), "Welke regels gelden in België voor het keuren van magazijnrekken?" (formulering gelijk aan het kernantwoord van stellingkeuring-belgie, Codex boek IV titel 2, art. IV.2-14, bronnen gecontroleerd op 2026-12-14) en een vraag voor kopers met link naar gebruikte-magazijnstellingen-keuren.
+- /regio/gent/: zelfde H2-aanpak ("Magazijnstellingen laten keuren in Gent en de regio North Sea Port") met link naar stellingkeuring-belgie en /inspectie-aanvragen/; meta ongewijzigd.
+- Type Regio uitgebreid met optionele velden lokaal (kop, alinea's, links) en faq; de template rendert die alleen als ze gevuld zijn. Hergebruik van de bestaande FAQ-component; geen nieuwe componenten.
+- Geen reistijden, klanten, vestiging of nieuwe juridische claims toegevoegd.
